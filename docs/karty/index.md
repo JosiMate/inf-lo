@@ -50,6 +50,16 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/wykresy-funkcji/#karta"
   },
   {
+    "plik": "wspomaganie-pomiarow",
+    "tytul": "Klasa 1 · Komputerowe wspomaganie pomiarów",
+    "url": "../klasa-1/wspomaganie-pomiarow/#karta"
+  },
+  {
+    "plik": "symulacje-w-arkuszu",
+    "tytul": "Klasa 1 · Symulacje komputerowe w arkuszu",
+    "url": "../klasa-1/symulacje-w-arkuszu/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"

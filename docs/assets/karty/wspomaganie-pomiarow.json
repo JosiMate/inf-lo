@@ -1,0 +1,209 @@
+{
+ "id": "inf-lo-wspomaganie-pomiarow",
+ "tytul": "Komputerowe wspomaganie pomiarów",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "POMIARY",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Odbijająca się piłka",
+   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
+   "polecenie": "Ćwiczenie 1, zakładka <em>Piłka</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_dt",
+       "Odstęp między 1. a 2. uderzeniem Δt [s]",
+       ""
+      ],
+      [
+       "z1_formula",
+       "Formuła z komórki D6",
+       "przepisz ją dokładnie"
+      ],
+      [
+       "z1_cm",
+       "Wysokość po 1. odbiciu [cm]",
+       ""
+      ],
+      [
+       "z1_srednio",
+       "Średnio zostaje wysokości (K8)",
+       "w procentach"
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z1_zrzut",
+     "opis": "tabela z formułami i wykres wysokości po kolejnych odbiciach"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Okres wahadła",
+   "poziom": "wymagania podstawowe · ocena 3, punkt 4 — ocena 4",
+   "polecenie": "Ćwiczenie 2, zakładka <em>Wahadło</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_max",
+       "Największa prędkość kątowa (G5)",
+       ""
+      ],
+      [
+       "z2_t1",
+       "Czas 1. maksimum [s]",
+       ""
+      ],
+      [
+       "z2_t6",
+       "Czas 6. maksimum [s]",
+       ""
+      ],
+      [
+       "z2_T",
+       "Okres T [s]",
+       ""
+      ],
+      [
+       "z2_L",
+       "Ocena 4: długość wahadła L [m]",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_dlaczego",
+     "wiersze": 2,
+     "pytanie": "Dlaczego okres liczysz z pięciu wahnięć, a nie z jednego?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "wykres przebiegu w czasie z tytułem i opisanymi osiami"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Mój pomiar w phyphox",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 3, zakładka <em>Mój pomiar</em>. Pomiar w parze telefonem.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_eksperyment",
+       "Eksperyment w aplikacji",
+       "np. Inelastic Collision, stoper akustyczny"
+      ],
+      [
+       "z3_warunki",
+       "Jak mierzyliście",
+       "wysokość, piłka, podłoże, ustawienia"
+      ],
+      [
+       "z3_format",
+       "Format eksportu danych",
+       ""
+      ],
+      [
+       "z3_wynik",
+       "Najważniejszy wynik z arkusza",
+       "z jednostką"
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_wniosek",
+     "wiersze": 3,
+     "pytanie": "Co wyszło inaczej niż w danych z lekcji i dlaczego?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "zakładka Mój pomiar z danymi, formułami i wykresem"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Rzut piłką z programu Tracker",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 4, zakładka <em>Tracker</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_rownanie",
+       "Równanie linii trendu y(t)",
+       "przepisz z wykresu"
+      ],
+      [
+       "z4_g",
+       "Przyspieszenie g [m/s²] (I6)",
+       ""
+      ],
+      [
+       "z4_blad",
+       "Błąd względny wobec 9,81 m/s² (I7)",
+       ""
+      ],
+      [
+       "z4_vx",
+       "Prędkość pozioma vx [m/s] (I9)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_roznica",
+     "wiersze": 3,
+     "pytanie": "Skąd mogła się wziąć różnica między twoim g a 9,81 m/s²?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "wykres y(t) z linią trendu i równaniem"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z5_poziom",
+     "pytanie": "Dane z czujnika opracowałbym w arkuszu",
+     "opcje": [
+      "samodzielnie, od danych do opisanego wykresu",
+      "samodzielnie, ale z zaglądaniem do materiału",
+      "z pomocą nauczyciela",
+      "jeszcze nie"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_trudne",
+     "wiersze": 2,
+     "pytanie": "Co sprawiło największy kłopot i jak sobie z tym poradziłeś?"
+    }
+   ]
+  }
+ ]
+}

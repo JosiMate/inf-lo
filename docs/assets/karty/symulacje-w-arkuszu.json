@@ -1,0 +1,273 @@
+{
+ "id": "inf-lo-symulacje-w-arkuszu",
+ "tytul": "Symulacje komputerowe w arkuszu",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "SYMULACJE",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Tysiąc rzutów kostką",
+   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
+   "polecenie": "Ćwiczenie 1, zakładka <em>Kostka</em>. Wyniki losowania wpisz te, które widzisz na swoim zrzucie.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_los",
+       "Formuła z komórki B5",
+       ""
+      ],
+      [
+       "z1_licz",
+       "Formuła z komórki E5",
+       ""
+      ],
+      [
+       "z1_najczestsze",
+       "Najczęstsze oczko i jego częstość",
+       "np. 4 — 18,1%"
+      ],
+      [
+       "z1_test",
+       "Test: suma, najmniejszy i największy wynik",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_f9",
+     "wiersze": 2,
+     "pytanie": "Co działo się z najczęstszym oczkiem po trzech naciśnięciach F9 i dlaczego?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z1_zrzut",
+     "opis": "tabela wyników z testem i wykres częstości"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Prawo wielkich liczb",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2, zakładka <em>Moneta</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_formula",
+       "Formuła z komórki C5",
+       ""
+      ],
+      [
+       "z2_po10",
+       "Częstość orłów po 10 rzutach",
+       ""
+      ],
+      [
+       "z2_po100",
+       "Częstość orłów po 100 rzutach",
+       ""
+      ],
+      [
+       "z2_po500",
+       "Częstość orłów po 500 rzutach",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_wniosek",
+     "wiersze": 2,
+     "pytanie": "Co pokazuje wykres — jak zmienia się częstość, gdy rzutów przybywa?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "wykres częstości orłów"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Dwie kostki",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 3, zakładka <em>Dwie kostki</em>. Przewidywanie wpisz, zanim zaczniesz.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_przewiduje",
+       "Przewiduję, że najczęściej wypadnie suma",
+       ""
+      ],
+      [
+       "z3_najczestsza",
+       "Najczęstsza suma w mojej symulacji",
+       ""
+      ],
+      [
+       "z3_formula",
+       "Formuła z komórki G5",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_dlaczego",
+     "wiersze": 2,
+     "pytanie": "Dlaczego ta suma wypada najczęściej?"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Model plotki",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 4, zakładka <em>Plotka</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_nowi",
+       "Formuła z komórki D8",
+       ""
+      ],
+      [
+       "z4_jutro",
+       "Formuła z komórki B9",
+       ""
+      ],
+      [
+       "z4_dzien1",
+       "Ile osób zna plotkę 1. dnia przy k = 2",
+       ""
+      ],
+      [
+       "z4_dni",
+       "Po ilu dniach zna ją 90% szkoły przy k = 2",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "tabela modelu i wykres liczby osób znających plotkę"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Pokrętło, warianty i granice modelu",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 5, zakładka <em>Plotka</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_k1",
+       "k = 1: dni do 90%",
+       ""
+      ],
+      [
+       "z5_k2",
+       "k = 2: dni do 90%",
+       ""
+      ],
+      [
+       "z5_k3",
+       "k = 3: dni do 90%",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_k05",
+     "wiersze": 2,
+     "pytanie": "Co dzieje się przy k = 0,5 i dlaczego?"
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_uproszczenia",
+     "wiersze": 3,
+     "pytanie": "Wypisz co najmniej dwa uproszczenia modelu, przez które wynik nie zgadza się z prawdziwą szkołą."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "pokrętło i wykres dla jednego z wariantów"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "tytul": "Liczba π metodą Monte Carlo",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 6, zakładka <em>Pi</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z6_formula",
+       "Formuła z komórki C5",
+       ""
+      ],
+      [
+       "z6_wyniki",
+       "Najmniejszy i największy wynik z pięciu losowań",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z6_dlaczego",
+     "wiersze": 3,
+     "pytanie": "Dlaczego wynik się zmienia i jak zrobić, żeby był dokładniejszy?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z6_zrzut",
+     "opis": "wykres punktów i komórki H5:H7"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z7_poziom",
+     "pytanie": "Prostą symulację w arkuszu zaplanowałbym i zbudował",
+     "opcje": [
+      "samodzielnie, od reguł do wykresu",
+      "samodzielnie, ale z zaglądaniem do materiału",
+      "z pomocą nauczyciela",
+      "jeszcze nie"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z7_trudne",
+     "wiersze": 2,
+     "pytanie": "Co sprawiło największy kłopot i jak sobie z tym poradziłeś?"
+    }
+   ]
+  }
+ ]
+}

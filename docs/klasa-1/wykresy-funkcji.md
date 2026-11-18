@@ -455,11 +455,11 @@ klawisz ++print-screen++ albo ++win+shift+s++.
 
     <div class="karta-pracy" data-karta="wykresy-funkcji"></div>
 
-Następny temat w dziale: *Komputerowe wspomaganie pomiarów* — w przygotowaniu.
-
 ---
 
 *Nazwy funkcji i poleceń podane są w polskiej wersji Excela i LibreOffice
 Calc. Kwoty przejazdów w skoroszycie są przykładowe,
 przygotowane na potrzeby lekcji; wyniki podane w ćwiczeniach policzono na tych
 danych. Stan sprawdzony 4 listopada 2026 r.*
+
+Następny temat: [Komputerowe wspomaganie pomiarów](wspomaganie-pomiarow.md).

@@ -32,8 +32,8 @@ ciebie i nie ma nic wspólnego z ocenami.
 | **[Zakupy grupowe z arkuszem](zakupy-grupowe.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Karta pracy — arkusz kalkulacyjny, część 1](podsumowanie-arkusz-1.md)** | — | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Wykresy funkcji w arkuszu](wykresy-funkcji.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Komputerowe wspomaganie pomiarów | 1 | *w przygotowaniu* |
-| Symulacje komputerowe w arkuszu | 2 | *w przygotowaniu* |
+| **[Komputerowe wspomaganie pomiarów](wspomaganie-pomiarow.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Symulacje komputerowe w arkuszu](symulacje-w-arkuszu.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | Tabele przestawne | 1 | *w przygotowaniu* |
 | Gromadzenie i przetwarzanie danych | 2 | *w przygotowaniu* |
 
