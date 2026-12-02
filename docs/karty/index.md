@@ -60,6 +60,16 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/symulacje-w-arkuszu/#karta"
   },
   {
+    "plik": "tabele-przestawne",
+    "tytul": "Klasa 1 · Tabele przestawne",
+    "url": "../klasa-1/tabele-przestawne/#karta"
+  },
+  {
+    "plik": "gromadzenie-danych",
+    "tytul": "Klasa 1 · Gromadzenie i przetwarzanie danych",
+    "url": "../klasa-1/gromadzenie-danych/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"

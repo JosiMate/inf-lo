@@ -34,8 +34,8 @@ ciebie i nie ma nic wspólnego z ocenami.
 | **[Wykresy funkcji w arkuszu](wykresy-funkcji.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Komputerowe wspomaganie pomiarów](wspomaganie-pomiarow.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Symulacje komputerowe w arkuszu](symulacje-w-arkuszu.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Tabele przestawne | 1 | *w przygotowaniu* |
-| Gromadzenie i przetwarzanie danych | 2 | *w przygotowaniu* |
+| **[Tabele przestawne](tabele-przestawne.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Gromadzenie i przetwarzanie danych](gromadzenie-danych.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 
 ### Dział III. Grafika wektorowa
 

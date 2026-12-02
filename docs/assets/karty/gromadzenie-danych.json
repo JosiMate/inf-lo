@@ -1,0 +1,250 @@
+{
+ "id": "inf-lo-gromadzenie-danych",
+ "tytul": "Gromadzenie i przetwarzanie danych",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "DANE",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Pobieram plik z otwartymi danymi",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1. Plik <code>s_d_575_2025.csv</code> otwarty w Notatniku.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_wiersze",
+       "Liczba wierszy w pliku",
+       ""
+      ],
+      [
+       "z1_separator",
+       "Separator kolumn",
+       ""
+      ],
+      [
+       "z1_naglowek",
+       "Czy plik ma wiersz nagłówka?",
+       ""
+      ],
+      [
+       "z1_stacja",
+       "Nazwa stacji w pliku",
+       ""
+      ],
+      [
+       "z1_tmax",
+       "Najwyższa temperatura 1 stycznia 2025 r.",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_otwarte",
+     "wiersze": 2,
+     "pytanie": "Czym są otwarte dane i jakie zdanie trzeba podać, gdy korzystasz z danych IMGW-PIB?"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Import do arkusza",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2. Ustawienia, które wybrałeś przy imporcie, i wynik testu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_kodowanie",
+       "Zestaw znaków (kodowanie)",
+       ""
+      ],
+      [
+       "z2_separator",
+       "Separator",
+       ""
+      ],
+      [
+       "z2_liczby",
+       "Ustawienie, dzięki któremu liczby z kropką są liczbami",
+       ""
+      ],
+      [
+       "z2_test",
+       "Wynik =ILE.LICZB(F2:F366)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "zaimportowane dane z nagłówkiem i komórką z testem"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Dane przygotowane do analizy",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 3, zakładka <em>Pogoda</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_tmax",
+       "Formuła z komórki C5",
+       ""
+      ],
+      [
+       "z3_opad",
+       "Formuła z komórki F5",
+       ""
+      ],
+      [
+       "z3_test",
+       "Test: dni z pomiarem Tśr i suma opadu",
+       ""
+      ],
+      [
+       "z3_braki",
+       "Daty dni bez pomiaru temperatury",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_czemu",
+     "wiersze": 2,
+     "pytanie": "Dlaczego brak pomiaru temperatury zostawiasz pusty, a pusty opad zamieniasz na 0?"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Statystyki roku",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 4. Wyniki z komórek K5:K13.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_max",
+       "Najwyższa Tmax [°C]",
+       ""
+      ],
+      [
+       "z4_min",
+       "Najniższa Tmin [°C]",
+       ""
+      ],
+      [
+       "z4_srednia",
+       "Średnia roczna Tśr [°C]",
+       ""
+      ],
+      [
+       "z4_opad",
+       "Suma opadu w roku [mm]",
+       ""
+      ],
+      [
+       "z4_upal",
+       "Dni upalne",
+       ""
+      ],
+      [
+       "z4_przymrozek",
+       "Dni z przymrozkiem",
+       ""
+      ],
+      [
+       "z4_data",
+       "Ocena 5: data najcieplejszego dnia i formuła",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Miesiące i wykresy",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_cieply",
+       "Najcieplejszy miesiąc i jego średnia Tśr",
+       ""
+      ],
+      [
+       "z5_mokry",
+       "Miesiąc z największą sumą opadu i ta suma",
+       ""
+      ],
+      [
+       "z5_formula",
+       "Formuła ze średnią Tśr dla stycznia",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "wykres przebiegu w czasie Tmax i Tmin oraz wykres kolumnowy opadu"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "tytul": "Raport „Rok 2025 w Tarnowie”",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 6. Raport według sekcji 6.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z6_raport",
+     "wiersze": 7,
+     "pytanie": "Co pokazują dane (co najmniej cztery liczby), czego nie mówią (co najmniej dwa ograniczenia) i skąd pochodzą."
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z7_poziom",
+     "pytanie": "Dane z innego serwisu (np. ankiety albo GUS) pobrałbym i opracował",
+     "opcje": [
+      "samodzielnie, od pobrania do raportu",
+      "samodzielnie, ale z zaglądaniem do materiału",
+      "z pomocą nauczyciela",
+      "jeszcze nie"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z7_trudne",
+     "wiersze": 2,
+     "pytanie": "Co sprawiło największy kłopot i jak sobie z tym poradziłeś?"
+    }
+   ]
+  }
+ ]
+}

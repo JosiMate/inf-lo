@@ -1,0 +1,231 @@
+{
+ "id": "inf-lo-tabele-przestawne",
+ "tytul": "Tabele przestawne",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "PRZESTAWNE",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Dane do poprawy",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, zakładka <em>Do poprawy</em>.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z1_bledy",
+     "wiersze": 6,
+     "pytanie": "Wypisz sześć rodzajów błędów, które znalazłeś, i jak każdy poprawiłeś."
+    },
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_suma",
+       "Test: suma kwot po poprawie",
+       ""
+      ],
+      [
+       "z1_ile",
+       "Test: ILE.LICZB w kolumnie Sztuk",
+       ""
+      ],
+      [
+       "z1_napoje",
+       "Suma kwot dla napojów w tabeli przestawnej",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z1_zrzut",
+     "opis": "poprawiona tabela z testem pod spodem i tabela przestawna z czterema kategoriami"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Pierwsza tabela przestawna",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2, zakładka <em>Sprzedaż</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_suma",
+       "Suma końcowa tabeli przestawnej",
+       ""
+      ],
+      [
+       "z2_test",
+       "Wynik =SUMA(I5:I239) w danych",
+       ""
+      ],
+      [
+       "z2_naj",
+       "Kategoria z największą sumą i jej kwota",
+       ""
+      ],
+      [
+       "z2_min",
+       "Kategoria z najmniejszą sumą i jej kwota",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "tabela przestawna posortowana od największej sumy i panel pól (albo okno układu w Calcu)"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Dni tygodnia",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 3, zakładka <em>Sprzedaż</em>.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_suma",
+       "Dzień z największą sumą kwot i ta suma",
+       ""
+      ],
+      [
+       "z3_liczba",
+       "Dzień z największą liczbą zakupów i ta liczba",
+       ""
+      ],
+      [
+       "z3_srednia",
+       "Dzień z najwyższą średnią kwotą zakupu i ta średnia",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_czemu",
+     "wiersze": 2,
+     "pytanie": "Dlaczego dzień z największą sumą nie ma najwyższej średniej?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "tabela z dniami w wierszach oraz sumą i średnią w wartościach"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Filtry",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 4. Liczby przepisz z arkusza.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_proc",
+       "Kanapki — % sumy końcowej",
+       ""
+      ],
+      [
+       "z4_p3",
+       "Suma kwot za kanapki na przerwie 3",
+       ""
+      ],
+      [
+       "z4_auto",
+       "Autofiltr: przerwa 3 i kwota co najmniej 10 zł — liczba wierszy",
+       ""
+      ],
+      [
+       "z4_zaaw",
+       "Filtr zaawansowany: słodycze w piątek albo kwota co najmniej 12 zł — liczba wierszy",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "wybor",
+     "id": "z4_lub",
+     "pytanie": "Warunki w różnych wierszach obszaru kryteriów łączy",
+     "opcje": [
+      "ORAZ — muszą być spełnione oba",
+      "LUB — wystarczy jeden"
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "obszar kryteriów i odfiltrowane dane"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Raport dla kierowniczki sklepiku",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_klasa",
+       "Klasa, która wydała najwięcej, i jej suma",
+       ""
+      ],
+      [
+       "z5_produkt",
+       "Produkt sprzedany w największej liczbie sztuk",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_raport",
+     "wiersze": 5,
+     "pytanie": "Raport w 3–4 zdaniach z liczbami: co, kiedy i na której przerwie sprzedaje się najlepiej, co doradzisz i czego te dane nie mówią."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "tabela przestawna z fragmentatorem (albo polem filtru) i wykresem przestawnym"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z6_poziom",
+     "pytanie": "Tabelę przestawną z własnych danych zbudowałbym",
+     "opcje": [
+      "samodzielnie, z filtrami i wykresem",
+      "samodzielnie, ale z zaglądaniem do materiału",
+      "z pomocą nauczyciela",
+      "jeszcze nie"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z6_trudne",
+     "wiersze": 2,
+     "pytanie": "Co sprawiło największy kłopot i jak sobie z tym poradziłeś?"
+    }
+   ]
+  }
+ ]
+}

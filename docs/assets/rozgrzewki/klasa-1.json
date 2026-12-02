@@ -6,7 +6,11 @@
     "instrukcje-warunkowe",
     "porownywanie-ofert",
     "zakupy-grupowe",
-    "wykresy-funkcji"
+    "wykresy-funkcji",
+    "wspomaganie-pomiarow",
+    "symulacje-w-arkuszu",
+    "tabele-przestawne",
+    "gromadzenie-danych"
   ],
   "tytuly": {
     "bezpieczna-praca": "Bezpieczna praca z komputerem",
@@ -14,7 +18,11 @@
     "instrukcje-warunkowe": "Stosowanie instrukcji warunkowych",
     "porownywanie-ofert": "Porównywanie ofert w arkuszu",
     "zakupy-grupowe": "Zakupy grupowe z arkuszem",
-    "wykresy-funkcji": "Wykresy funkcji w arkuszu"
+    "wykresy-funkcji": "Wykresy funkcji w arkuszu",
+    "wspomaganie-pomiarow": "Komputerowe wspomaganie pomiarów",
+    "symulacje-w-arkuszu": "Symulacje komputerowe w arkuszu",
+    "tabele-przestawne": "Tabele przestawne",
+    "gromadzenie-danych": "Gromadzenie i przetwarzanie danych"
   },
   "pytania": [
     {
@@ -225,6 +233,146 @@
       "temat": "wykresy-funkcji",
       "pytanie": "Linia trendu przejazdów taksówką ma równanie y = 3,27x + 8,41. Co oznaczają te dwie liczby?",
       "odpowiedz": "3,27 zł to stawka za każdy kilometr, 8,41 zł — opłata startowa (kwota dla x = 0).",
+      "kod": ""
+    },
+    {
+      "id": "lo1-pomiary-001",
+      "temat": "wspomaganie-pomiarow",
+      "pytanie": "Czujnik zapisuje pomiary z częstotliwością 50 Hz. Ile wierszy danych powstanie w ciągu 12 sekund?",
+      "odpowiedz": "600 — 50 pomiarów na każdą sekundę.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-pomiary-002",
+      "temat": "wspomaganie-pomiarow",
+      "pytanie": "Dlaczego okres wahadła lepiej odczytać z czasu między 1. a 6. maksimum podzielonego przez 5 niż z dwóch sąsiednich maksimów?",
+      "odpowiedz": "Błąd odczytu czasu jest ten sam, ale dzieli się przez 5 — wynik jest dokładniejszy.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-pomiary-003",
+      "temat": "wspomaganie-pomiarow",
+      "pytanie": "Plik CSV z liczbami zapisanymi z kropką (1.05) otwierasz w polskim arkuszu. Co może się stać z tymi liczbami?",
+      "odpowiedz": "Część może zamienić się na daty (1 maja), a część zostać tekstem — polskie ustawienia oczekują przecinka dziesiętnego.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-pomiary-004",
+      "temat": "wspomaganie-pomiarow",
+      "pytanie": "Jaki wykres wybierasz dla danych z czujnika: czas i zmierzona wartość, 600 punktów?",
+      "odpowiedz": "Wykres punktowy z liniami bez znaczników — czas na osi X (wykres przebiegu w czasie).",
+      "kod": ""
+    },
+    {
+      "id": "lo1-pomiary-005",
+      "temat": "wspomaganie-pomiarow",
+      "pytanie": "Co pokaże komórka z formułą =ZAOKR(D6*100;0), jeśli w D6 jest 0,723416?",
+      "odpowiedz": "72 — wysokość w centymetrach, zaokrąglona do całości.",
+      "kod": "=ZAOKR(D6*100;0)"
+    },
+    {
+      "id": "lo1-symulacje-001",
+      "temat": "symulacje-w-arkuszu",
+      "pytanie": "Którą formułą zasymulujesz rzut kostką do gry?",
+      "odpowiedz": "=LOS.ZAKR(1;6) — liczba całkowita od 1 do 6 włącznie.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-symulacje-002",
+      "temat": "symulacje-w-arkuszu",
+      "pytanie": "Co się dzieje z wynikami LOS i LOS.ZAKR, gdy wpiszesz coś w innej komórce albo naciśniesz F9?",
+      "odpowiedz": "Arkusz losuje wszystkie liczby od nowa. Żeby zatrzymać wynik, wkleja się go jako wartości.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-symulacje-003",
+      "temat": "symulacje-w-arkuszu",
+      "pytanie": "Rzucasz dwiema kostkami i dodajesz oczka. Która suma wypada najczęściej?",
+      "odpowiedz": "7 — daje ją sześć z 36 układów.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-symulacje-004",
+      "temat": "symulacje-w-arkuszu",
+      "pytanie": "Co mówi prawo wielkich liczb o częstości orłów w rzutach monetą?",
+      "odpowiedz": "Im więcej rzutów, tym bliżej częstość jest prawdopodobieństwa 1/2.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-symulacje-005",
+      "temat": "symulacje-w-arkuszu",
+      "pytanie": "W C5 jest =SUMA($B$5:B5). Jak będzie wyglądać ta formuła w C9 po skopiowaniu w dół?",
+      "odpowiedz": "=SUMA($B$5:B9) — początek zakresu stoi w miejscu, koniec się przesuwa.",
+      "kod": "=SUMA($B$5:B5)"
+    },
+    {
+      "id": "lo1-przestawne-001",
+      "temat": "tabele-przestawne",
+      "pytanie": "Co robi tabela przestawna z surowymi danymi?",
+      "odpowiedz": "Grupuje wiersze o tej samej wartości (np. kategorii) i liczy dla każdej grupy sumę, liczbę albo średnią.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przestawne-002",
+      "temat": "tabele-przestawne",
+      "pytanie": "W danych są zapisy „Napoje” i „Napój”. Ile wierszy dla napojów pokaże tabela przestawna?",
+      "odpowiedz": "Dwa — to dla niej dwie różne kategorie. Zapisy trzeba ujednolicić.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przestawne-003",
+      "temat": "tabele-przestawne",
+      "pytanie": "Pod danymi został wiersz RAZEM i trafił do zakresu tabeli przestawnej. Co stanie się z sumą końcową?",
+      "odpowiedz": "Będzie dwa razy za duża — wiersz RAZEM doda się jak każdy inny.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przestawne-004",
+      "temat": "tabele-przestawne",
+      "pytanie": "Poprawiłeś kwotę w danych, a tabela przestawna pokazuje starą sumę. Co robisz?",
+      "odpowiedz": "Odświeżasz tabelę przestawną (w Excelu Alt+F5) — sama się nie przelicza.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przestawne-005",
+      "temat": "tabele-przestawne",
+      "pytanie": "W filtrze zaawansowanym dwa warunki stoją w różnych wierszach obszaru kryteriów. Jak są połączone?",
+      "odpowiedz": "LUB — wystarczy, że wiersz danych spełnia jeden z nich. Warunki w jednym wierszu łączy ORAZ.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-dane-001",
+      "temat": "gromadzenie-danych",
+      "pytanie": "Plik CSV z IMGW otwarty w arkuszu ma wszystkie wartości w kolumnie A. Co ustawisz przy imporcie?",
+      "odpowiedz": "Separator — przecinek.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-dane-002",
+      "temat": "gromadzenie-danych",
+      "pytanie": "Zamiast TARNÓW widzisz dziwny znak w miejscu Ó. Co poprawisz przy imporcie?",
+      "odpowiedz": "Zestaw znaków (kodowanie) na Windows-1250 — Europa Środkowa.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-dane-003",
+      "temat": "gromadzenie-danych",
+      "pytanie": "W danych IMGW pusty opad ma status 9. Jaką wartość wpiszesz do analizy?",
+      "odpowiedz": "0 mm — status 9 znaczy „brak zjawiska”, czyli tego dnia nie padało.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-dane-004",
+      "temat": "gromadzenie-danych",
+      "pytanie": "Dlaczego brakującego pomiaru temperatury nie zamienia się na 0 °C?",
+      "odpowiedz": "ŚREDNIA policzyłaby wymyślony mroźny dzień. Puste komórki ŚREDNIA pomija.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-dane-005",
+      "temat": "gromadzenie-danych",
+      "pytanie": "Jakie zdanie trzeba podać, gdy korzysta się z danych IMGW-PIB?",
+      "odpowiedz": "„Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy”, a przy przetworzonych danych — informację o przetworzeniu.",
       "kod": ""
     }
   ]
