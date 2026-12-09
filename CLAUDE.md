@@ -9,7 +9,7 @@ Informatyka w liceum, zakres podstawowy: klasa **1A** (`docs/klasa-1/` — arkus
 1. **Commit i push robi Józef.** Nie uruchamiaj `git add`, `git commit`, `git push`
    (są zablokowane w `.claude/settings.json`). Na koniec podaj listę zmienionych plików.
 2. **Repozytorium jest publiczne.** Klucze, rozwiązania, scenariusze i prawdziwe arkusze
-   sprawdzianów trafiają tylko do `../_materialy-nauczycielskie/<klasa>`, nigdy tutaj.
+   sprawdzianów trafiają tylko do `../_materialy-nauczycielskie/1A` (klasa-1) albo `/2LOA` (klasa-2), nigdy tutaj.
 3. **Nie zmieniaj** `id` pól w kartach pracy, `data-karta`, `id` pytań w bankach ani tekstu
    wierszy w spisach tematów — przeglądarki uczniów trzymają pod nimi postęp.
 4. Pliki UTF-8, końce linii pilnuje `.gitattributes`. Zmieniaj fragmenty (Edit), nie
