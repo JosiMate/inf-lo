@@ -35,7 +35,7 @@ ciebie i nie ma nic wspólnego z ocenami.
 | **[Karta pracy — Python, część 1](podsumowanie-python-1.md)** | — | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Algorytm Euklidesa w praktyce](algorytm-euklidesa.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Badanie własności liczb całkowitych](wlasnosci-liczb.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Sortowanie bąbelkowe i przez wstawianie | 2 | *w przygotowaniu* |
+| **[Sortowanie bąbelkowe i przez wstawianie](sortowanie.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 
 ### Dział III. Tworzenie stron internetowych
 
@@ -43,10 +43,10 @@ ciebie i nie ma nic wspólnego z ocenami.
 
 | Temat | Godz. | Materiały |
 | --- | :---: | --- |
-| Projekt strony internetowej | 1 | *w przygotowaniu* |
-| Podstawy pracy z HTML-em | 2 | *w przygotowaniu* |
-| Podstawy pracy z CSS-em | 2 | *w przygotowaniu* |
-| Publikacja i ocena strony WWW | 1 | *w przygotowaniu* |
+| **[Projekt strony internetowej](projekt-strony.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Podstawy pracy z HTML-em](podstawy-html.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Podstawy pracy z CSS-em](podstawy-css.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Publikacja i ocena strony WWW](publikacja-strony.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 
 ### Dział IV. Projekt: multimedialny przewodnik
 

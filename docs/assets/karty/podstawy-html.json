@@ -1,0 +1,105 @@
+{
+ "id": "inf-lo-podstawy-html",
+ "tytul": "Podstawy pracy z HTML-em",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 2",
+ "klasa": "2LOA",
+ "sufiks": "INF-LO-PODSTAWY-HTML",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Znaczniki HTML",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcje 1–3. Wpisz, do czego służy każdy znacznik.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z1_html", "<html lang=\"pl\">", "np. korzeń dokumentu, język strony"],
+      ["z1_head", "<head>", ""],
+      ["z1_meta", "<meta charset=\"UTF-8\">", ""],
+      ["z1_title", "<title>", ""],
+      ["z1_nav", "<nav>", ""],
+      ["z1_img", "<img src=\"…\" alt=\"…\"> — rola atrybutu alt", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_atrybut",
+     "wiersze": 2,
+     "pytanie": "W kodzie <a href=\"atrakcje.html\">Atrakcje</a> wskaż znacznik otwierający, atrybut z wartością, treść i znacznik zamykający."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Walidacja kodu HTML",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcja 6 i ćwiczenie 5. Sprawdź plik <code>index.html</code> walidatorem W3C i dołącz zrzut ekranu wyniku bez błędów.",
+   "pola": [
+    {
+     "typ": "zrzut",
+     "id": "z2_walidator",
+     "opis": "wynik walidatora W3C dla index.html — bez Errors"
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_bledy",
+     "wiersze": 3,
+     "pytanie": "Jakie błędy (Errors) wykrył walidator za pierwszym razem i jak je poprawiłeś? Jeśli nie było błędów, napisz, które ostrzeżenia przeczytałeś."
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Szablon strony i menu",
+   "poziom": "wymagania podstawowe i rozszerzające · oceny 3–4",
+   "polecenie": "Ćwiczenia 2–3. Wklej kod elementu <code>nav</code> z menu z <code>index.html</code> i z drugiej podstrony. Dołącz pliki <code>index.html</code> i drugiej podstrony jako załączniki.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z3_menu_index",
+     "wiersze": 5,
+     "pytanie": "Kod <nav> z pliku index.html."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_menu_podstrona",
+     "wiersze": 5,
+     "pytanie": "Kod <nav> z drugiej podstrony (nazwa pliku: wpisz na początku)."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_roznice",
+     "wiersze": 3,
+     "pytanie": "Co jest takie samo w obu plikach, a co zmieniłeś na podstronie?"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Elementy w dokumencie HTML",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Sekcje 4–5 i ćwiczenie 4. Wklej kod elementów, które wstawiłeś do strony „Przewodnik po mojej okolicy”.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z4_lista_tabela",
+     "wiersze": 8,
+     "pytanie": "Kod listy i tabeli z treścią twojego przewodnika (co najmniej 3 punkty listy; tabela z nagłówkami i wierszem danych)."
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_obraz_link",
+     "wiersze": 4,
+     "pytanie": "Kod obrazu z opisem alt i odnośnika zewnętrznego."
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_mapa",
+     "wiersze": 3,
+     "pytanie": "Kod osadzonej mapy (iframe). Skąd wziąłeś adres mapy?"
+    }
+   ]
+  }
+ ]
+}

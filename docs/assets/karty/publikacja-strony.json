@@ -1,0 +1,147 @@
+{
+  "id": "inf-lo-publikacja-strony",
+  "tytul": "Publikacja i ocena strony WWW",
+  "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 2",
+  "klasa": "2LOA",
+  "sufiks": "INF-LO-PUBLIKACJA-STRONY",
+  "zadania": [
+    {
+      "nr": 1,
+      "tytul": "Lista kontrolna przed publikacją",
+      "poziom": "wymagania podstawowe · ocena 3",
+      "polecenie": "Sekcja 2 i ćwiczenie 1. Sprawdź własne pliki i wpisz wynik przy każdym punkcie (OK albo co poprawiłeś). Dołącz zrzuty wyników walidatorów.",
+      "pola": [
+        {
+          "typ": "tabela",
+          "wiersze": [
+            [
+              "z1_index",
+              "strona główna nazywa się index.html",
+              "OK / poprawiłem: …"
+            ],
+            [
+              "z1_nazwy",
+              "nazwy plików: małe litery, bez spacji i polskich znaków",
+              "OK / poprawiłem: …"
+            ],
+            [
+              "z1_sciezki",
+              "ścieżki względne, nazwy w kodzie zgodne z plikami co do litery",
+              "OK / poprawiłem: …"
+            ],
+            [
+              "z1_alt",
+              "każdy obraz ma alt",
+              "OK / poprawiłem: …"
+            ],
+            [
+              "z1_odnosniki",
+              "menu i odnośniki między podstronami działają",
+              "OK / poprawiłem: …"
+            ]
+          ]
+        },
+        {
+          "typ": "zrzut",
+          "id": "z1_walidator_html",
+          "opis": "wynik walidatora HTML (W3C) dla index.html — bez Errors"
+        },
+        {
+          "typ": "zrzut",
+          "id": "z1_walidator_css",
+          "opis": "wynik walidatora CSS (W3C) dla style.css — bez Errors"
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "tytul": "Wybór usługi hostingowej",
+      "poziom": "wymagania rozszerzające · ocena 4",
+      "polecenie": "Sekcja 3 i ćwiczenie 2. Porównaj dwie usługi według kryteriów i uzasadnij wybór dla swojej strony.",
+      "pola": [
+        {
+          "typ": "tabela",
+          "wiersze": [
+            [
+              "z2_koszt",
+              "koszt",
+              "GitHub Pages: … / serwer w pracowni: …"
+            ],
+            [
+              "z2_konto",
+              "konto i minimalny wiek",
+              "GitHub Pages: … / serwer w pracowni: …"
+            ],
+            [
+              "z2_adres",
+              "adres strony",
+              "GitHub Pages: … / serwer w pracowni: …"
+            ],
+            [
+              "z2_trwalosc",
+              "trwałość i widoczność",
+              "GitHub Pages: … / serwer w pracowni: …"
+            ]
+          ]
+        },
+        {
+          "typ": "tekst",
+          "id": "z2_wybor",
+          "wiersze": 5,
+          "pytanie": "Którą usługę wybierasz dla swojej strony „Przewodnik po mojej okolicy”? Uzasadnij, co jest dla ciebie najważniejsze i z czego rezygnujesz."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "tytul": "Opublikowana strona",
+      "poziom": "wymagania dopełniające · ocena 5",
+      "polecenie": "Sekcja 4 i ćwiczenie 3. Opublikuj stronę, otwórz ją na innym urządzeniu i dołącz zrzut ekranu. Dołącz też pliki <code>index.html</code> i <code>style.css</code> jako załączniki.",
+      "pola": [
+        {
+          "typ": "tekst",
+          "id": "z3_adres",
+          "wiersze": 2,
+          "pytanie": "Adres opublikowanej strony (URL). Jeśli nie możesz założyć konta — opisz własnymi słowami kroki publikacji w GitHub Pages."
+        },
+        {
+          "typ": "zrzut",
+          "id": "z3_telefon",
+          "opis": "strona otwarta na telefonie lub innym komputerze pod adresem opublikowanej strony"
+        },
+        {
+          "typ": "tekst",
+          "id": "z3_problemy",
+          "wiersze": 3,
+          "pytanie": "Co nie działało po publikacji (style, obrazy, odnośniki) i jak to naprawiłeś? Jeśli wszystko działało — napisz, co sprawdziłeś."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "tytul": "Ocena strony według celu",
+      "poziom": "dla chętnych · zapowiedź zadań na ocenę 6",
+      "polecenie": "Sekcja 5 i ćwiczenie 4. Oceń stronę koleżanki lub kolegi (albo własną) według celu z projektu.",
+      "pola": [
+        {
+          "typ": "tekst",
+          "id": "z4_cel",
+          "wiersze": 3,
+          "pytanie": "Jaki cel i odbiorcę ma oceniana strona? Czy od razu to widać?"
+        },
+        {
+          "typ": "tekst",
+          "id": "z4_dobrze",
+          "wiersze": 3,
+          "pytanie": "Jedna rzecz, która działa dobrze — z uzasadnieniem (według kryteriów z sekcji 5)."
+        },
+        {
+          "typ": "tekst",
+          "id": "z4_poprawic",
+          "wiersze": 3,
+          "pytanie": "Jedna rzecz do poprawy — z uzasadnieniem i propozycją zmiany."
+        }
+      ]
+    }
+  ]
+}

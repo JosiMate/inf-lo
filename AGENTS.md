@@ -432,6 +432,34 @@ wpisaniem (zasada 5).
 `poprawna` liczy się od 0. `odpowiedz` porównywana jest bez wielkości liter,
 polskich znaków i interpunkcji. Klucz `"typ"` jest ignorowany — nie dodawaj go.
 
+### Podgląd HTML i CSS na żywo (`html-podglad.js`)
+
+Uczeń zmienia kod w polach, strona obok odświeża się sama. Ramka `iframe sandbox` bez skryptów — nic nie wychodzi poza stronę. Przyciski „Telefon / Komputer” (360 px) służą do sprawdzania `@media`; „Przywróć przykład” cofa zmiany. Inicjalizacja na `document$.subscribe` (działa z `navigation.instant`). Kod w ukrytych `<textarea>`, **nie** w `<script type="text/plain">` — przy przejściu z menu Material podmienia takie `<script>` i je wykonuje.
+
+```html
+<div class="html-podglad" markdown="0" data-wysokosc="220">
+<textarea hidden data-jezyk="html">
+<h1>Witaj</h1>
+</textarea>
+<textarea hidden data-jezyk="css">
+h1 { color: teal; }
+</textarea>
+<textarea hidden data-jezyk="testy">
+[
+  {"html": "h1", "opis": "jest nagłówek h1"},
+  {"html": "nav a", "ile": 2, "opis": "w nav są co najmniej 2 odnośniki"},
+  {"brak": "img:not([alt])", "opis": "każdy obraz ma alt"},
+  {"css": "h1", "wlasciwosc": "color", "opis": "h1 ma ustawiony kolor"}
+]
+</textarea>
+</div>
+```
+
+- Pole `css` i `testy` są opcjonalne; w treści pola nie może wystąpić `</textarea>`, encje (`&amp;`) trzeba podwoić.
+- Testy (przycisk „✓ Sprawdź”): `html` — selektor musi pasować (`ile` = minimum, domyślnie 1); `brak` — selektor nie może pasować; `css` — musi istnieć reguła o tym selektorze (także w `@media`), opcjonalnie `wlasciwosc` i `wartosc` (zawiera).
+- Sprawdzanie działa lokalnie, bez oceny i zapisu. `DOMParser` po cichu naprawia błędy HTML, więc testy **nie zastępują** walidatora W3C — sprawdzają obecność, nie wygląd. Napisz to uczniom przy ćwiczeniu.
+- Style: blok „podgląd HTML i CSS na żywo” w `docs/assets/extra.css` (tryb ciemny: ramka podglądu zawsze na białym tle, wyniki mają osobne kolory dla `slate`).
+
 ### Tryb prezentacji (`slajdy.js`)
 
 Skrypt `slajdy.js` dodaje przycisk „Tryb prezentacji” pod głównym nagłówkiem `h1` na stronach tematów (rozpoznawanych po ramce „O tym temacie” razem z kryteriami sukcesu, rozgrzewką albo quizem — dlatego strony „Wymagania i bhp” przycisku nie mają). Uruchamia pełnoekranową prezentację ze strony bez konieczności tworzenia osobnych slajdów.

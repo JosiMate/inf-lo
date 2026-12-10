@@ -8,7 +8,12 @@
     "przetwarzanie-napisow",
     "szyfrowanie",
     "algorytm-euklidesa",
-    "wlasnosci-liczb"
+    "wlasnosci-liczb",
+    "sortowanie",
+    "projekt-strony",
+    "podstawy-html",
+    "podstawy-css",
+    "publikacja-strony"
   ],
   "tytuly": {
     "prawo-w-sieci": "Prawo w sieci",
@@ -18,7 +23,12 @@
     "przetwarzanie-napisow": "Przetwarzanie napisów",
     "szyfrowanie": "Szyfrowanie i deszyfrowanie tekstu",
     "algorytm-euklidesa": "Algorytm Euklidesa w praktyce",
-    "wlasnosci-liczb": "Badanie własności liczb całkowitych"
+    "wlasnosci-liczb": "Badanie własności liczb całkowitych",
+    "sortowanie": "Sortowanie bąbelkowe i przez wstawianie",
+    "projekt-strony": "Projekt strony internetowej",
+    "podstawy-html": "Podstawy pracy z HTML-em",
+    "podstawy-css": "Podstawy pracy z CSS-em",
+    "publikacja-strony": "Publikacja i ocena strony WWW"
   },
   "pytania": [
     {
@@ -287,6 +297,157 @@
       "temat": "wlasnosci-liczb",
       "pytanie": "Od której liczby zaczynasz skreślać wielokrotności 5 w sicie Eratostenesa i dlaczego?",
       "odpowiedz": "Od 25 = 5 · 5 — mniejsze wielokrotności 5 skreśliły już 2 i 3."
+    },
+    {
+      "id": "lo2-sortowanie-001",
+      "temat": "sortowanie",
+      "pytanie": "Czym różni się sorted(lista) od lista.sort()?",
+      "odpowiedz": "sorted() zwraca nową, posortowaną listę i nie zmienia starej; sort() sortuje listę w miejscu i zwraca None."
+    },
+    {
+      "id": "lo2-sortowanie-002",
+      "temat": "sortowanie",
+      "pytanie": "Jak wygląda lista [4, 1, 3, 2] po jednym przejściu sortowania bąbelkowego?",
+      "odpowiedz": "[1, 3, 2, 4] — największa liczba „wypłynęła” na koniec."
+    },
+    {
+      "id": "lo2-sortowanie-003",
+      "temat": "sortowanie",
+      "pytanie": "Jak jednym wierszem zamienić miejscami elementy a[j] i a[j + 1]?",
+      "odpowiedz": "Przypisaniem równoległym: a[j], a[j + 1] = a[j + 1], a[j].",
+      "kod": "a[j], a[j + 1] = a[j + 1], a[j]"
+    },
+    {
+      "id": "lo2-sortowanie-004",
+      "temat": "sortowanie",
+      "pytanie": "Na czym polega sortowanie przez wstawianie?",
+      "odpowiedz": "Bierzesz kolejny element i wstawiasz go we właściwe miejsce posortowanej lewej części listy, przesuwając większe elementy w prawo — jak karty w ręce."
+    },
+    {
+      "id": "lo2-sortowanie-005",
+      "temat": "sortowanie",
+      "pytanie": "Ile porównań wykona sortowanie przez wstawianie dla 10 liczb już posortowanych rosnąco?",
+      "odpowiedz": "9 — każdy element porównuje się tylko z lewym sąsiadem. Sortowanie bąbelkowe bez ulepszeń wykona 45."
+    },
+    {
+      "id": "lo2-projekt-001",
+      "temat": "projekt-strony",
+      "pytanie": "Wymień po kolei pierwsze cztery etapy tworzenia strony WWW.",
+      "odpowiedz": "Cel, odbiorca, treści, mapa witryny (potem makieta, kod, walidacja, publikacja, ocena)."
+    },
+    {
+      "id": "lo2-projekt-002",
+      "temat": "projekt-strony",
+      "pytanie": "Czym różni się mapa witryny od makiety?",
+      "odpowiedz": "Mapa witryny pokazuje podstrony i odnośniki między nimi (drzewo plików); makieta pokazuje układ jednej strony — bloki typu nagłówek, menu, treść, stopka."
+    },
+    {
+      "id": "lo2-projekt-003",
+      "temat": "projekt-strony",
+      "pytanie": "Jak nazywa się plik strony głównej i jakich znaków unikamy w nazwach plików strony?",
+      "odpowiedz": "index.html; unikamy spacji, wielkich liter i polskich znaków — słowa łączymy myślnikiem."
+    },
+    {
+      "id": "lo2-projekt-004",
+      "temat": "projekt-strony",
+      "pytanie": "Który etap następuje bezpośrednio przed publikacją strony i po co?",
+      "odpowiedz": "Walidacja kodu — sprawdzenie i poprawienie błędów, zanim strona trafi na serwer."
+    },
+    {
+      "id": "lo2-projekt-005",
+      "temat": "projekt-strony",
+      "pytanie": "Podaj przykład dobrze sformułowanego celu strony o twojej miejscowości.",
+      "odpowiedz": "Np. „Strona pomoże turyście zaplanować jednodniową wycieczkę po miejscowości” — mówi, dla kogo jest i co ma ułatwić, więc da się ocenić, czy się udało."
+    },
+    {
+      "id": "lo2-html-001",
+      "temat": "podstawy-html",
+      "pytanie": "Jaka jest różnica między znacznikiem, elementem i atrybutem? Pokaż na przykładzie <a href=\"index.html\">Start</a>.",
+      "odpowiedz": "Znacznik to <a …> lub </a>; atrybut to href=\"index.html\" (nazwa i wartość w znaczniku otwierającym); element to całość od <a …> do </a>, razem z treścią „Start”."
+    },
+    {
+      "id": "lo2-html-002",
+      "temat": "podstawy-html",
+      "pytanie": "Z jakich czterech elementów składa się typowy układ strony (blok z makiety → element HTML5)?",
+      "odpowiedz": "Nagłówek → header, menu → nav, treść → main, stopka → footer."
+    },
+    {
+      "id": "lo2-html-003",
+      "temat": "podstawy-html",
+      "pytanie": "Co wypisze len(\"<p>Ala</p>\") i jaki ma to związek z kodem HTML?",
+      "odpowiedz": "10 — kod strony to zwykły tekst (napis): <p> to 3 znaki, Ala 3, </p> 4."
+    },
+    {
+      "id": "lo2-html-004",
+      "temat": "podstawy-html",
+      "pytanie": "Po co w elemencie img atrybut alt i jaki błąd zgłosi walidator, gdy go zabraknie?",
+      "odpowiedz": "alt opisuje obraz słowami (dla czytnika ekranu i gdy obraz się nie wczyta); bez niego walidator zgłasza błąd (Error) — obraz musi mieć alt."
+    },
+    {
+      "id": "lo2-html-005",
+      "temat": "podstawy-html",
+      "pytanie": "Czym różnią się w walidatorze W3C komunikaty Errors i Warnings?",
+      "odpowiedz": "Errors to błędy — poprawiasz wszystkie; Warnings to ostrzeżenia — czytasz je i oceniasz, czy coś zmienić."
+    },
+    {
+      "id": "lo2-css-001",
+      "temat": "podstawy-css",
+      "pytanie": "Co robi reguła h1 { color: navy; } — który to selektor, właściwość i wartość?",
+      "odpowiedz": "Selektor h1 (wybiera nagłówki h1), właściwość color (kolor tekstu), wartość navy (granatowy)."
+    },
+    {
+      "id": "lo2-css-002",
+      "temat": "podstawy-css",
+      "pytanie": "Jak zapisać w CSS selektor klasy ciekawostka i selektor identyfikatora glowny?",
+      "odpowiedz": ".ciekawostka (z kropką) oraz #glowny (z krzyżykiem)."
+    },
+    {
+      "id": "lo2-css-003",
+      "temat": "podstawy-css",
+      "pytanie": "Do akapitu pasują reguły p { color: red; } oraz .wazne { color: green; } (akapit ma class=\"wazne\"). Jaki ma kolor i dlaczego?",
+      "odpowiedz": "Zielony — klasa ma wyższą specyficzność niż znacznik; kolejność liczy się dopiero przy równej specyficzności."
+    },
+    {
+      "id": "lo2-css-004",
+      "temat": "podstawy-css",
+      "pytanie": "Wymień cztery warstwy modelu pudełkowego od środka na zewnątrz.",
+      "odpowiedz": "Treść, padding (odstęp wewnątrz), border (ramka), margin (odstęp na zewnątrz)."
+    },
+    {
+      "id": "lo2-css-005",
+      "temat": "podstawy-css",
+      "pytanie": "Dlaczego arkusz CSS warto sprawdzić walidatorem, skoro strona „wygląda dobrze”?",
+      "odpowiedz": "Przeglądarka po cichu pomija błędne deklaracje (np. brak jednostki, literówka we właściwości), więc część stylów może nie działać; wychwytuje to walidator CSS."
+    },
+    {
+      "id": "lo2-pub-001",
+      "temat": "publikacja-strony",
+      "pytanie": "Dlaczego strona główna witryny nazywa się index.html?",
+      "odpowiedz": "Serwer otwiera plik index.html, gdy w adresie nie ma nazwy pliku — to strona domyślna."
+    },
+    {
+      "id": "lo2-pub-002",
+      "temat": "publikacja-strony",
+      "pytanie": "Na komputerze strona ma style, a po publikacji ich nie ma. Plik to Style.css, a w kodzie href=\"style.css\". Dlaczego?",
+      "odpowiedz": "Serwer rozróżnia wielkie i małe litery (Windows na dysku nie), więc nie znajduje pliku style.css; nazwy muszą zgadzać się co do litery."
+    },
+    {
+      "id": "lo2-pub-003",
+      "temat": "publikacja-strony",
+      "pytanie": "Dlaczego w kodzie strony używamy ścieżek względnych (obrazy/zamek.jpg), a nie takich jak C:\\Users\\ola\\zamek.jpg?",
+      "odpowiedz": "Ścieżka z dysku istnieje tylko na twoim komputerze; względna działa wszędzie tam, gdzie zachowany jest układ folderów, także na serwerze."
+    },
+    {
+      "id": "lo2-pub-004",
+      "temat": "publikacja-strony",
+      "pytanie": "Wymień trzy kryteria, według których porównuje się usługi hostingowe.",
+      "odpowiedz": "Np. koszt, wymagane konto i minimalny wiek, adres strony, trwałość i widoczność strony (kto ją widzi i może usunąć)."
+    },
+    {
+      "id": "lo2-pub-005",
+      "temat": "publikacja-strony",
+      "pytanie": "Walidator HTML nie zgłasza błędów. Czy to znaczy, że strona jest dobra? Uzasadnij.",
+      "odpowiedz": "Nie — walidator sprawdza poprawność zapisu, a nie to, czy strona jest czytelna i realizuje cel z projektu; to ocenia człowiek według kryteriów."
     }
   ]
 }

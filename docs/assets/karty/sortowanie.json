@@ -1,0 +1,209 @@
+{
+ "id": "inf-lo-sortowanie",
+ "tytul": "Sortowanie bąbelkowe i przez wstawianie",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 2",
+ "klasa": "2LOA",
+ "sufiks": "INF-LO-SORTOWANIE",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Sortowanie w praktyce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcje 1–2 i ćwiczenie 1.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z1_gdzie",
+     "wiersze": 3,
+     "pytanie": "Podaj trzy przykłady sortowania danych, których nie ma w tabeli w sekcji 1. Przy każdym napisz, co jest sortowane i w jakim porządku."
+    },
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_top3",
+       "Ćwiczenie 1: trzy najlepsze wyniki",
+       ""
+      ],
+      [
+       "z1_kod",
+       "Ćwiczenie 1: instrukcja, która je wypisała",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_none",
+     "wiersze": 2,
+     "pytanie": "Dlaczego <code>print(wyniki.sort())</code> wypisuje <code>None</code>, a <code>print(sorted(wyniki))</code> — posortowaną listę?"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Sortowanie bąbelkowe na kartce",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Sekcje 3–4 i ćwiczenie 2. Rozpisz na kartce sortowanie bąbelkowe listy <code>[6, 2, 9, 1, 5]</code> — wpisz wygląd listy po każdym przejściu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_p1",
+       "Po 1. przejściu",
+       "[…]"
+      ],
+      [
+       "z2_p2",
+       "Po 2. przejściu",
+       "[…]"
+      ],
+      [
+       "z2_p3",
+       "Po 3. przejściu",
+       "[…]"
+      ],
+      [
+       "z2_p4",
+       "Po 4. przejściu",
+       "[…]"
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_babel",
+     "wiersze": 2,
+     "pytanie": "Dlaczego po pierwszym przejściu największa liczba na pewno stoi na końcu listy?"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Sortowanie bąbelkowe w Pythonie",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 3. Funkcja <code>sortuj_babelkowo(a)</code>.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z3_zakres",
+     "wiersze": 3,
+     "pytanie": "Dlaczego wewnętrzna pętla to <code>range(n - 1 - k)</code>? Co by się stało przy <code>range(n)</code>?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "okienko z funkcją i wynikiem przycisku ✓ Sprawdź"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Sortowanie przez wstawianie na kartce",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Sekcja 5. Rozpisz na kartce sortowanie przez wstawianie listy <code>[6, 2, 9, 1, 5]</code> — wpisz wygląd listy po wstawieniu każdego elementu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_w2",
+       "Po wstawieniu 2",
+       "[…]"
+      ],
+      [
+       "z4_w9",
+       "Po wstawieniu 9",
+       "[…]"
+      ],
+      [
+       "z4_w1",
+       "Po wstawieniu 1",
+       "[…]"
+      ],
+      [
+       "z4_w5",
+       "Po wstawieniu 5",
+       "[…]"
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_karty",
+     "wiersze": 2,
+     "pytanie": "Opisz własnymi słowami, czym różni się sortowanie przez wstawianie od bąbelkowego."
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Od największego i przez wstawianie w Pythonie",
+   "poziom": "wymagania rozszerzające i dopełniające · oceny 4–5",
+   "polecenie": "Ćwiczenia 4 i 5 (ćwiczenie 6 — dla chętnych).",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_zmiana",
+       "Ćwiczenie 4: co zmieniłeś w funkcji z ćwiczenia 3",
+       ""
+      ],
+      [
+       "z5_imiona",
+       "Ćwiczenie 4: wynik dla [\"ola\", \"ewa\", \"adam\", \"zenon\"]",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "ćwiczenie 5: okienko z funkcją sortuj_wstawianie i wynikiem przycisku ✓ Sprawdź"
+    },
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_1000_pos",
+       "Ćwiczenie 6 (dla chętnych): porównania dla 1000 liczb posortowanych",
+       ""
+      ],
+      [
+       "z5_1000_odw",
+       "Ćwiczenie 6 (dla chętnych): porównania dla 1000 liczb posortowanych odwrotnie",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z6_poziom",
+     "pytanie": "Funkcję sortującą bąbelkowo napisałbym",
+     "opcje": [
+      "samodzielnie, bez zaglądania do materiału",
+      "samodzielnie, ale z zaglądaniem do materiału",
+      "z pomocą nauczyciela",
+      "jeszcze nie"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z6_trudne",
+     "wiersze": 2,
+     "pytanie": "Co sprawiło największy kłopot i jak sobie z tym poradziłeś?"
+    }
+   ]
+  }
+ ]
+}

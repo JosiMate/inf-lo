@@ -113,6 +113,31 @@ otwierasz, klikając nazwę tematu.
     "plik": "wlasnosci-liczb",
     "tytul": "Klasa 2 · Badanie własności liczb całkowitych",
     "url": "../klasa-2/wlasnosci-liczb/#karta"
+  },
+  {
+    "plik": "sortowanie",
+    "tytul": "Klasa 2 · Sortowanie bąbelkowe i przez wstawianie",
+    "url": "../klasa-2/sortowanie/#karta"
+  },
+  {
+    "plik": "projekt-strony",
+    "tytul": "Klasa 2 · Projekt strony internetowej",
+    "url": "../klasa-2/projekt-strony/#karta"
+  },
+  {
+    "plik": "podstawy-html",
+    "tytul": "Klasa 2 · Podstawy pracy z HTML-em",
+    "url": "../klasa-2/podstawy-html/#karta"
+  },
+  {
+    "plik": "podstawy-css",
+    "tytul": "Klasa 2 · Podstawy pracy z CSS-em",
+    "url": "../klasa-2/podstawy-css/#karta"
+  },
+  {
+    "plik": "publikacja-strony",
+    "tytul": "Klasa 2 · Publikacja i ocena strony WWW",
+    "url": "../klasa-2/publikacja-strony/#karta"
   }
 ]
 </script>

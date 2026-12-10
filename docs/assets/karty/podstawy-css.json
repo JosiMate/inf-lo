@@ -1,0 +1,138 @@
+{
+  "id": "inf-lo-podstawy-css",
+  "tytul": "Podstawy pracy z CSS-em",
+  "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 2",
+  "klasa": "2LOA",
+  "sufiks": "INF-LO-PODSTAWY-CSS",
+  "zadania": [
+    {
+      "nr": 1,
+      "tytul": "Czym jest CSS",
+      "poziom": "wymagania konieczne · ocena 2",
+      "polecenie": "Sekcje 1–2. Wybierz odpowiedź i dopisz, jak podłączyć arkusz do strony.",
+      "pola": [
+        {
+          "typ": "wybor",
+          "id": "z1_css",
+          "pytanie": "CSS to język, który opisuje",
+          "opcje": [
+            "wygląd strony: kolory, czcionki, odstępy",
+            "strukturę strony: nagłówki, listy, tabele",
+            "sposób wysyłania strony na serwer",
+            "działanie przeglądarki"
+          ]
+        },
+        {
+          "typ": "tekst",
+          "id": "z1_link",
+          "wiersze": 2,
+          "pytanie": "Napisz element, którym podłączasz arkusz style.css do strony, i wskaż, w której części dokumentu HTML go umieszczasz."
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "tytul": "Czytanie reguł CSS",
+      "poziom": "wymagania podstawowe · ocena 3",
+      "polecenie": "Sekcje 2–3 i ćwiczenie 2. Do każdej reguły wpisz: selektor, właściwość, wartość i krótko — co zmienia na stronie.",
+      "pola": [
+        {
+          "typ": "tabela",
+          "wiersze": [
+            [
+              "z2_nav",
+              "nav a { color: white; background-color: #1a5276; }",
+              "selektor …; właściwości …; zmienia: …"
+            ],
+            [
+              "z2_glowny",
+              "#glowny { text-align: center; }",
+              "selektor …; właściwość …; wartość …; zmienia: …"
+            ],
+            [
+              "z2_footer",
+              "footer p { font-size: 0.8em; }",
+              "selektor …; właściwość …; wartość …; zmienia: …"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "tytul": "Walidacja CSS",
+      "poziom": "wymagania podstawowe · ocena 3",
+      "polecenie": "Sekcja 7 i ćwiczenie 3. Sprawdź plik <code>style.css</code> walidatorem CSS i dołącz zrzut ekranu wyniku bez błędów.",
+      "pola": [
+        {
+          "typ": "zrzut",
+          "id": "z3_walidator",
+          "opis": "wynik walidatora CSS dla style.css — bez Errors"
+        },
+        {
+          "typ": "tekst",
+          "id": "z3_bledy",
+          "wiersze": 3,
+          "pytanie": "Jakie błędy (Errors) wykrył walidator za pierwszym razem i jak je poprawiłeś? Jeśli nie było błędów, napisz, które ostrzeżenia przeczytałeś."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "tytul": "Kaskada i specyficzność",
+      "poziom": "wymagania rozszerzające · ocena 4",
+      "polecenie": "Sekcja 4 i ćwiczenie 4. Najpierw przewiduj, potem sprawdź w okienku. Dla każdego elementu napisz kolor i uzasadnij: specyficzność czy kolejność.",
+      "pola": [
+        {
+          "typ": "tekst",
+          "id": "z4_akapity",
+          "wiersze": 6,
+          "pytanie": "Jakiego koloru jest akapit 1, 2, 3 (z id top) i 4 (poza main)? Przy każdym napisz, która reguła wygrała i dlaczego."
+        },
+        {
+          "typ": "tekst",
+          "id": "z4_h2",
+          "wiersze": 3,
+          "pytanie": "Nagłówek h2 ma dwie reguły o tej samej specyficzności (red, potem purple). Który kolor wygra i z jakiej zasady to wynika?"
+        },
+        {
+          "typ": "tekst",
+          "id": "z4_wlasne",
+          "wiersze": 4,
+          "pytanie": "Wymyśl własny przykład: dwie reguły dla tego samego elementu, z których wygrywa ta zapisana wcześniej. Wyjaśnij, dlaczego."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "tytul": "Wygląd elementów strony",
+      "poziom": "wymagania dopełniające · ocena 5",
+      "polecenie": "Sekcje 5–6 i ćwiczenia 5–6. Ostyluj nagłówek, menu, stopkę i ramkę „ciekawostka” według palety z projektu, a pliki dołącz jako załączniki (<code>style.css</code> i strony HTML).",
+      "pola": [
+        {
+          "typ": "zrzut",
+          "id": "z5_strona",
+          "opis": "strona po stylizacji: nagłówek, menu, stopka i ramka ciekawostka"
+        },
+        {
+          "typ": "tekst",
+          "id": "z5_paleta",
+          "wiersze": 3,
+          "pytanie": "Jakie kolory zawiera twoja paleta (podaj zapis każdego koloru) i do czego służy każdy z nich?"
+        },
+        {
+          "typ": "tekst",
+          "id": "z5_menu",
+          "wiersze": 8,
+          "pytanie": "Wklej reguły CSS dla menu (nav i nav a) i napisz, co robi display: flex."
+        },
+        {
+          "typ": "tekst",
+          "id": "z5_ciekawostka",
+          "wiersze": 6,
+          "pytanie": "Wklej regułę .ciekawostka i dwa miejsca w HTML-u, w których użyłeś tej klasy."
+        }
+      ]
+    }
+  ]
+}

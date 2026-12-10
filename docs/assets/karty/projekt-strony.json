@@ -1,0 +1,113 @@
+{
+ "id": "inf-lo-projekt-strony",
+ "tytul": "Projekt strony internetowej",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 2",
+ "klasa": "2LOA",
+ "sufiks": "INF-LO-PROJEKT-STRONY",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Etapy tworzenia strony",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcja 1 i ćwiczenie 1. Do każdej sytuacji wpisz numer i nazwę etapu z tabeli.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z1_walidator", "Kolega sprawdził stronę w walidatorze i znalazł dwa błędy", "np. 7 — walidacja"],
+      ["z1_szkic", "Narysowałaś nagłówek, menu, treść i stopkę na kartce", ""],
+      ["z1_telefon", "Zastanawiasz się, czy ktoś będzie czytał stronę na telefonie", ""],
+      ["z1_serwer", "Wgrywasz pliki na serwer i dostajesz adres strony", ""],
+      ["z1_zdjecia", "Zbierasz zdjęcia i zapisujesz, skąd każde pochodzi", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_czemu",
+     "wiersze": 3,
+     "pytanie": "Dlaczego walidacja jest przed publikacją, a kod dopiero po makiecie? Odpowiedz jednym zdaniem o każdym z tych dwóch etapów."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Harmonogram pracy nad witryną",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2. Zaplanuj sześć lekcji działu: co będzie gotowe na koniec każdej.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z2_l1", "Lekcja 1 (projekt strony)", "np. cel, odbiorca, mapa, makieta"],
+      ["z2_l2", "Lekcja 2 (HTML)", ""],
+      ["z2_l3", "Lekcja 3 (HTML)", ""],
+      ["z2_l4", "Lekcja 4 (CSS)", ""],
+      ["z2_l5", "Lekcja 5 (CSS)", ""],
+      ["z2_l6", "Lekcja 6 (publikacja i ocena)", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_ryzyko",
+     "wiersze": 2,
+     "pytanie": "Który etap może zająć ci więcej czasu, niż zaplanowałeś, i co wtedy zrobisz?"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Mapa witryny i makieta",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Sekcje 3–4 i ćwiczenie 3. Zapisz mapę witryny tekstem i dołącz zdjęcie szkicu makiety strony głównej.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z3_mapa",
+     "wiersze": 6,
+     "pytanie": "Mapa witryny — wypisz strony, każdą nazwą pliku (małe litery, bez spacji i polskich znaków), i napisz, z której do której prowadzą odnośniki."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_makieta",
+     "opis": "zdjęcie makiety strony głównej: nagłówek, menu, treść, stopka"
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_menu",
+     "wiersze": 2,
+     "pytanie": "Jakie pozycje będzie miało menu i dlaczego akurat te?"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Projekt witryny „Przewodnik po mojej okolicy”",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Sekcje 2 i 5 oraz ćwiczenie 4. Uzupełnij projekt witryny, którą zbudujesz w kolejnych tematach.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z4_cel", "Cel strony (jedno zdanie)", "Strona pomoże … w …"],
+      ["z4_odbiorca", "Odbiorca", "kto i na czym czyta"],
+      ["z4_podstrony", "Podstrony (nazwy plików)", "index.html, …"],
+      ["z4_kolory", "Kolory (2–3, kody lub nazwy)", ""],
+      ["z4_czcionka", "Czcionka", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_tresci",
+     "wiersze": 5,
+     "pytanie": "Lista treści: dla każdej podstrony napisz, jakie teksty, zdjęcia i inne elementy na niej będą."
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_zrodla",
+     "wiersze": 5,
+     "pytanie": "Źródła obrazów: dla każdego pliku z folderu obrazy podaj autora i licencję (albo napisz, że zdjęcie jest własne)."
+    }
+   ]
+  }
+ ]
+}
