@@ -1,0 +1,280 @@
+{
+ "id": "inf-lo-praca-z-krzywymi",
+ "tytul": "Praca z krzywymi",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "KRZYWE",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Obrys liścia",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, plik 1, pole 1. Obrysuj liść narzędziem Pióro.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_wezly",
+       "Ile węzłów ma twoja ścieżka (zamknięta)",
+       ""
+      ],
+      [
+       "z1_przeciaganie",
+       "W których punktach przeciągałeś myszą (numery)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "wybor",
+     "id": "z1_pomoc",
+     "pytanie": "To ćwiczenie wykonałem",
+     "opcje": [
+      "samodzielnie",
+      "z podpowiedziami ze strony",
+      "z pomocą nauczyciela"
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z1_zrzut",
+     "opis": "obrys liścia narzędziem Pióro, z widocznymi węzłami"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Serce i krzywe Béziera",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2, plik 1, pole 2. Dopasuj krzywe do kształtu serca.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z2_uchwyty",
+     "wiersze": 3,
+     "pytanie": "Po co są uchwyty węzła? Co robi ich kierunek, a co długość?"
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_kiedy",
+     "wiersze": 3,
+     "pytanie": "Czym jest krzywa Béziera i kiedy się ją stosuje? Podaj dwa przykłady."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "serce z zaznaczonym węzłem i widocznymi uchwytami"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Węzły i zamiana w ścieżkę",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 3, plik 1, pole 3. Zamień koło w ścieżkę i wygładź zygzak.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_kolo",
+       "Ile węzłów ma koło po zamianie w ścieżkę",
+       ""
+      ],
+      [
+       "z3_rodzaj",
+       "Jakiego rodzaju są te węzły",
+       ""
+      ],
+      [
+       "z3_ostry",
+       "Węzeł ostry: jak wygląda krzywa w węźle i kiedy go użyjesz",
+       ""
+      ],
+      [
+       "z3_gladki",
+       "Węzeł gładki: jak wygląda krzywa w węźle i kiedy go użyjesz",
+       ""
+      ],
+      [
+       "z3_symetryczny",
+       "Węzeł symetryczny: czym różni się od gładkiego",
+       ""
+      ],
+      [
+       "z3_zygzak",
+       "Jakiego rodzaju węzłów użyłeś do wygładzenia zygzaka",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_strata",
+     "wiersze": 2,
+     "pytanie": "Co zyskujesz, a co tracisz, zamieniając koło w ścieżkę?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "koło po zamianie w ścieżkę z widocznymi węzłami oraz wygładzony zygzak"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Napis na okręgu",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 4, plik 1, pole 4. Ułóż napis na okręgu odznaki.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_zaznaczenie",
+       "Co zaznaczyłeś przed poleceniem „Umieść na ścieżce”",
+       ""
+      ],
+      [
+       "z4_zmiana",
+       "Co zrobiłeś, żeby napis zmieścił się na pierścieniu",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "gotowa odznaka z napisem ułożonym na okręgu"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Kwiat w trybie Spiro",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5, plik 2, pole 1. Narysuj kwiat w trybie Spiro.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_wezly",
+       "Ile węzłów ma kwiat",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_roznica",
+     "wiersze": 3,
+     "pytanie": "Czym różni się ten sam układ punktów narysowany w trybie Spiro i zwykłym Piórem (same kliknięcia)?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "kwiat narysowany w trybie Spiro"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "tytul": "Girlanda z listków",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 6, plik 2, pole 2. Ułóż listki wzdłuż ścieżki.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z6_wzor",
+       "Który obiekt był wzorem, a który ścieżką",
+       ""
+      ],
+      [
+       "z6_efekt",
+       "Jak nazywa się efekt, którego użyłeś",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z6_ruch",
+     "wiersze": 2,
+     "pytanie": "Co się stało z listkami, gdy przesunąłeś węzeł ścieżki?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z6_zrzut",
+     "opis": "girlanda z listków ułożona wzdłuż ścieżki"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "tytul": "Ornament z fal",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 7, plik 2, pole 3. Zbuduj ornament z krzywych Béziera.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z7_wezly",
+       "Ile węzłów ma jeden okres fali",
+       ""
+      ],
+      [
+       "z7_rodzaj",
+       "Jakiego rodzaju są węzły na osi fali i dlaczego",
+       ""
+      ],
+      [
+       "z7_okresy",
+       "Z ilu okresów składa się twoja fala",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z7_pomysl",
+     "wiersze": 2,
+     "pytanie": "Jak z jednego okresu zbudowałeś cały ornament?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z7_zrzut",
+     "opis": "gotowy ornament: dwie fale w przeciwfazie z kółkami na przecięciach"
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "tytul": "Samoocena",
+   "poziom": "samoocena · nie oceniana",
+   "polecenie": "Na koniec: jak ci poszło.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z8_poziom",
+     "pytanie": "Krzywą Piórem i jej węzły potrafię teraz poprawić",
+     "opcje": [
+      "samodzielnie, także w trybie Spiro i z deseniem",
+      "z zaglądaniem do materiału",
+      "z pomocą nauczyciela"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z8_trudne",
+     "wiersze": 2,
+     "pytanie": "Co było najtrudniejsze na tych lekcjach?"
+    }
+   ]
+  }
+ ]
+}

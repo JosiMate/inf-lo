@@ -11,7 +11,8 @@
     "symulacje-w-arkuszu",
     "tabele-przestawne",
     "gromadzenie-danych",
-    "podstawy-grafiki-wektorowej"
+    "podstawy-grafiki-wektorowej",
+    "praca-z-krzywymi"
   ],
   "tytuly": {
     "bezpieczna-praca": "Bezpieczna praca z komputerem",
@@ -24,7 +25,8 @@
     "symulacje-w-arkuszu": "Symulacje komputerowe w arkuszu",
     "tabele-przestawne": "Tabele przestawne",
     "gromadzenie-danych": "Gromadzenie i przetwarzanie danych",
-    "podstawy-grafiki-wektorowej": "Podstawy edycji grafiki wektorowej"
+    "podstawy-grafiki-wektorowej": "Podstawy edycji grafiki wektorowej",
+    "praca-z-krzywymi": "Praca z krzywymi"
   },
   "pytania": [
     {
@@ -417,6 +419,48 @@
       "temat": "podstawy-grafiki-wektorowej",
       "pytanie": "Co zostanie z obiektu z konturem i wypełnieniem, gdy wyłączysz wypełnienie?",
       "odpowiedz": "Sam obrys z przezroczystym wnętrzem. Wypełnienie i kontur to dwie niezależne właściwości.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-001",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Co ustalają uchwyty węzła krzywej Béziera?",
+      "odpowiedz": "Kierunek, w którym krzywa wychodzi z węzła, i to, jak mocno się wygina (długość uchwytu).",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-002",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Czym różni się kliknięcie od kliknięcia z przeciągnięciem narzędziem Pióro?",
+      "odpowiedz": "Samo kliknięcie daje węzeł bez uchwytów i prosty odcinek. Kliknięcie z przeciągnięciem daje węzeł z uchwytami, czyli odcinek zakrzywiony.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-003",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Wymień trzy rodzaje węzłów i powiedz, który użyjesz w czubku liścia.",
+      "odpowiedz": "Ostry, gładki, symetryczny (jest też automatyczny). W czubku liścia — ostry, bo uchwyty są niezależne i krzywa może się załamać.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-004",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Co zyskujesz, a co tracisz, zamieniając koło w ścieżkę?",
+      "odpowiedz": "Zyskujesz węzły i uchwyty, czyli swobodę zmiany konturu. Tracisz parametry kształtu, na przykład promień zmieniany jedną liczbą.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-005",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Co zaznaczasz, żeby umieścić napis na okręgu?",
+      "odpowiedz": "Tekst i ścieżkę (okrąg) naraz, a potem wybierasz polecenie umieszczenia tekstu na ścieżce.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-krzywe-006",
+      "temat": "praca-z-krzywymi",
+      "pytanie": "Na czym polega tryb Spiro narzędzia Pióro?",
+      "odpowiedz": "Klikasz tylko punkty, a program sam prowadzi przez nie gładką krzywą, bez uchwytów do ręcznej korekty.",
       "kod": ""
     }
   ]

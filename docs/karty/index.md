@@ -75,6 +75,11 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/podstawy-grafiki-wektorowej/#karta"
   },
   {
+    "plik": "praca-z-krzywymi",
+    "tytul": "Klasa 1 · Praca z krzywymi",
+    "url": "../klasa-1/praca-z-krzywymi/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"
