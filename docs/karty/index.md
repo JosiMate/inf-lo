@@ -70,6 +70,11 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/gromadzenie-danych/#karta"
   },
   {
+    "plik": "podstawy-grafiki-wektorowej",
+    "tytul": "Klasa 1 · Podstawy edycji grafiki wektorowej",
+    "url": "../klasa-1/podstawy-grafiki-wektorowej/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"

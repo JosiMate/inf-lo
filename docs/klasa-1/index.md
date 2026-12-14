@@ -43,7 +43,7 @@ ciebie i nie ma nic wspólnego z ocenami.
 
 | Temat | Godz. | Materiały |
 | --- | :---: | --- |
-| Podstawy edycji grafiki wektorowej | 1 | *w przygotowaniu* |
+| **[Podstawy edycji grafiki wektorowej](podstawy-grafiki-wektorowej.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | Praca z krzywymi | 2 | *w przygotowaniu* |
 | Przekształcanie obiektów | 1 | *w przygotowaniu* |
 | Projektowanie logo | 1 | *w przygotowaniu* |

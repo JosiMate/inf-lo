@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="940" viewBox="0 0 1240 940">
+  <title>Grafika wektorowa — podstawy (klasa 1A)</title>
+  <g id="cwiczenie-1" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 1">
+  <rect x="20" y="20" width="600" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="34" y="50" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 1. Domek</text>
+  <text x="34" y="72" font-family="sans-serif" font-size="13" fill="#5d6d7e">Złóż domek z kształtów, potem dodaj napis Narzędziem Tekst.</text>
+    <rect id="sciana" x="40" y="380" width="170" height="60" fill="#f4d03f" stroke="#7d6608" stroke-width="3"/>
+    <polygon id="dach" points="230,430 330,430 280,380" fill="#c0392b" stroke="#7b241c" stroke-width="3"/>
+    <rect id="drzwi" x="350" y="395" width="36" height="55" fill="#6e4628" stroke="#3e2714" stroke-width="2"/>
+    <rect id="okno" x="410" y="400" width="50" height="40" fill="#5dade2" stroke="#1b4f72" stroke-width="3"/>
+    <circle id="slonce" cx="540" cy="410" r="30" fill="#f7dc6f" stroke="#b7950b" stroke-width="3"/>
+    <rect id="trawa" x="480" y="395" width="120" height="50" fill="#58a050" stroke="#2e6b27" stroke-width="2"/>
+    <text x="40" y="365" font-family="sans-serif" font-size="13" fill="#5d6d7e">Gotowe kształty: ściana, dach, drzwi, okno, słońce, trawa. Ułóż z nich domek w pustym polu nad nimi.</text>
+  </g>
+  <g id="cwiczenie-2" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 2">
+  <rect x="640" y="20" width="580" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="654" y="50" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 2. Wektor i raster</text>
+  <text x="654" y="72" font-family="sans-serif" font-size="13" fill="#5d6d7e">Ten sam domek dwa razy: rysunek wektorowy (lewy) i obrazek z pikseli (prawy).</text>
+    <g id="wektorowy">
+      <rect x="660" y="200" width="240" height="30" fill="#58a050"/>
+      <rect x="660" y="140" width="240" height="60" fill="#d6eaf8"/>
+      <rect x="700" y="150" width="150" height="75" fill="#f4d03f"/>
+      <polygon points="690,150 860,150 775,100" fill="#c0392b"/>
+      <rect x="735" y="190" width="24" height="35" fill="#6e4628"/>
+      <rect x="790" y="165" width="28" height="22" fill="#5dade2"/>
+    </g>
+    <image id="rastrowy" x="930" y="100" width="240" height="240" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAIAAABvFaqvAAAAY0lEQVR42mO49uoHVRDDEDTogKU2EFFqEMQUYsxiINIUgmYxEG8KfrMYSDIFj1kMJBmBxzgG8kzBNAvFoC8X7ElCA21Q7NpHcDRwBuW5aUAQNQ2iKIxGDQIZFLEggCpoGBsEAInerpsopL+jAAAAAElFTkSuQmCC"/>
+    <text x="660" y="300" font-family="sans-serif" font-size="14" fill="#2c3e50">Wektorowy</text>
+    <text x="930" y="360" font-family="sans-serif" font-size="14" fill="#2c3e50">Rastrowy (24 × 24 piksele)</text>
+    <text x="660" y="420" font-family="sans-serif" font-size="13" fill="#5d6d7e">Przybliż oba rysunki: dziesięciokrotnie, potem jeszcze bardziej.</text>
+  </g>
+  <g id="cwiczenie-3" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 3">
+  <rect x="20" y="480" width="600" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="34" y="510" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 3. Sygnalizator</text>
+  <text x="34" y="532" font-family="sans-serif" font-size="13" fill="#5d6d7e">Ułóż, wyrównaj i pogrupuj obiekty, ustaw kolejność i pokoloruj światła.</text>
+    <circle id="swiatlo-1" cx="150" cy="680" r="38" fill="#bdc3c7" stroke="#2c3e50" stroke-width="3"/>
+    <circle id="swiatlo-2" cx="205" cy="760" r="38" fill="#bdc3c7" stroke="#2c3e50" stroke-width="3"/>
+    <circle id="swiatlo-3" cx="120" cy="840" r="38" fill="#bdc3c7" stroke="#2c3e50" stroke-width="3"/>
+    <rect id="obudowa" x="300" y="560" width="150" height="320" rx="20" fill="#34495e" stroke="#17202a" stroke-width="3"/>
+    <text x="40" y="905" font-family="sans-serif" font-size="13" fill="#5d6d7e">Obudowa (ciemna) jest na wierzchu — w gotowym sygnalizatorze światła mają być na niej.</text>
+  </g>
+  <g id="cwiczenie-4" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 4">
+  <rect x="640" y="480" width="580" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="654" y="510" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 4. Przyciski</text>
+  <text x="654" y="532" font-family="sans-serif" font-size="13" fill="#5d6d7e">Nadaj trzem przyciskom wypełnienie i kontur według poleceń na stronie.</text>
+    <rect id="przycisk-1" x="740" y="560" width="380" height="80" rx="16" fill="#d5d8dc" stroke="#566573" stroke-width="1"/>
+    <text x="930" y="609" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2c3e50">Przycisk 1</text>
+    <rect id="przycisk-2" x="740" y="670" width="380" height="80" rx="16" fill="#d5d8dc" stroke="#566573" stroke-width="1"/>
+    <text x="930" y="719" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2c3e50">Przycisk 2</text>
+    <rect id="przycisk-3" x="740" y="780" width="380" height="80" rx="16" fill="#d5d8dc" stroke="#566573" stroke-width="1"/>
+    <text x="930" y="829" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2c3e50">Przycisk 3</text>
+  </g>
+</svg>

@@ -1,0 +1,169 @@
+{
+ "id": "inf-lo-podstawy-grafiki-wektorowej",
+ "tytul": "Podstawy edycji grafiki wektorowej",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "WEKTOR",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Domek z gotowych kształtów",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, pole 1 pliku. Złóż domek, dodaj napis i duplikat okna.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_obiekty",
+       "Z ilu obiektów składa się twój domek (razem z napisem i duplikatem okna)",
+       ""
+      ],
+      [
+       "z1_napis",
+       "Napis, który dodałeś Narzędziem Tekst",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "wybor",
+     "id": "z1_pomoc",
+     "pytanie": "To ćwiczenie wykonałem",
+     "opcje": [
+      "samodzielnie",
+      "z podpowiedziami ze strony",
+      "z pomocą nauczyciela"
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z1_zrzut",
+     "opis": "gotowy rysunek domku z napisem"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Wektor i raster",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2, pole 2 pliku. Przybliż oba rysunki.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z2_roznica",
+     "wiersze": 3,
+     "pytanie": "Co zobaczyłeś na obu rysunkach po przybliżeniu i dlaczego tak jest?"
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_zalety",
+     "wiersze": 3,
+     "pytanie": "Podaj dwie zalety grafiki wektorowej w porównaniu z rastrową."
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_wada",
+     "wiersze": 2,
+     "pytanie": "Podaj jedną wadę grafiki wektorowej i jedno zastosowanie, w którym lepszy jest raster."
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Sygnalizator",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 3, pole 3 pliku. Wyrównaj, ustaw kolejność, pokoloruj i zgrupuj.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_wyrownanie",
+       "Jakie dwa polecenia wyrównania i rozmieszczenia zastosowałeś do świateł",
+       ""
+      ],
+      [
+       "z3_kolejnosc",
+       "Co zrobiłeś, żeby światła były widoczne na obudowie",
+       ""
+      ],
+      [
+       "z3_grupa",
+       "Ile obiektów jest w grupie sygnalizatora",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "gotowy sygnalizator z zaznaczoną grupą"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Przyciski: wypełnienie i kontur",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 4, pole 4 pliku. Ustaw wypełnienie i kontur trzech przycisków.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_grubosc",
+       "Grubość konturu przycisku 1",
+       ""
+      ],
+      [
+       "z4_przerywany",
+       "Który przycisk ma linię przerywaną i jaką grubość konturu",
+       ""
+      ],
+      [
+       "z4_gradient",
+       "Od jakiego do jakiego koloru poszedł gradient przycisku 3",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_roznica",
+     "wiersze": 3,
+     "pytanie": "Czym różni się wypełnienie od konturu? Co zostanie z obiektu, gdy wyłączysz wypełnienie?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "trzy przyciski z różnymi wypełnieniami i konturami"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Samoocena",
+   "poziom": "samoocena · nie oceniana",
+   "polecenie": "Na koniec: jak ci poszło.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z5_poziom",
+     "pytanie": "Rysunek w Inkscape potrafię teraz zrobić",
+     "opcje": [
+      "samodzielnie, z kolorami i wyrównaniem",
+      "z zaglądaniem do materiału",
+      "z pomocą nauczyciela"
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_trudne",
+     "wiersze": 2,
+     "pytanie": "Co było najtrudniejsze na tej lekcji?"
+    }
+   ]
+  }
+ ]
+}

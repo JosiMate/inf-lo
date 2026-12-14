@@ -10,7 +10,8 @@
     "wspomaganie-pomiarow",
     "symulacje-w-arkuszu",
     "tabele-przestawne",
-    "gromadzenie-danych"
+    "gromadzenie-danych",
+    "podstawy-grafiki-wektorowej"
   ],
   "tytuly": {
     "bezpieczna-praca": "Bezpieczna praca z komputerem",
@@ -22,7 +23,8 @@
     "wspomaganie-pomiarow": "Komputerowe wspomaganie pomiarów",
     "symulacje-w-arkuszu": "Symulacje komputerowe w arkuszu",
     "tabele-przestawne": "Tabele przestawne",
-    "gromadzenie-danych": "Gromadzenie i przetwarzanie danych"
+    "gromadzenie-danych": "Gromadzenie i przetwarzanie danych",
+    "podstawy-grafiki-wektorowej": "Podstawy edycji grafiki wektorowej"
   },
   "pytania": [
     {
@@ -373,6 +375,48 @@
       "temat": "gromadzenie-danych",
       "pytanie": "Jakie zdanie trzeba podać, gdy korzysta się z danych IMGW-PIB?",
       "odpowiedz": "„Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy”, a przy przetworzonych danych — informację o przetworzeniu.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-001",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Czym różni się grafika wektorowa od rastrowej?",
+      "odpowiedz": "Wektorowa składa się z obiektów opisanych liczbami (kształt, położenie, kolor), rastrowa — z pikseli.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-002",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Co stanie się z krawędziami rysunku wektorowego po powiększeniu 20 razy?",
+      "odpowiedz": "Zostaną ostre — program liczy rysunek od nowa. Raster pokazałby kwadraty albo rozmycie.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-003",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Podaj jedną zaletę i jedną wadę grafiki wektorowej.",
+      "odpowiedz": "Zaleta: skaluje się bez utraty jakości (albo: każdy obiekt można zmienić osobno). Wada: nie nadaje się do zdjęć z płynnymi przejściami barw.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-004",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Dwa obiekty zachodzą na siebie i dolny jest niewidoczny. Jak go odsłonisz bez przesuwania?",
+      "odpowiedz": "Zmieniasz kolejność: dolny obiekt na wierzch albo górny na spód.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-005",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Co daje grupowanie obiektów?",
+      "odpowiedz": "Grupa zachowuje się jak jeden obiekt (przesuwasz i skalujesz razem), ale elementy dalej istnieją osobno.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-wektor-006",
+      "temat": "podstawy-grafiki-wektorowej",
+      "pytanie": "Co zostanie z obiektu z konturem i wypełnieniem, gdy wyłączysz wypełnienie?",
+      "odpowiedz": "Sam obrys z przezroczystym wnętrzem. Wypełnienie i kontur to dwie niezależne właściwości.",
       "kod": ""
     }
   ]
