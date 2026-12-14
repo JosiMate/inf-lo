@@ -46,7 +46,7 @@ ciebie i nie ma nic wspólnego z ocenami.
 | **[Podstawy edycji grafiki wektorowej](podstawy-grafiki-wektorowej.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Praca z krzywymi](praca-z-krzywymi.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Przekształcanie obiektów](przeksztalcanie-obiektow.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Projektowanie logo | 1 | *w przygotowaniu* |
+| **[Projektowanie logo](projektowanie-logo.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | Projektowanie infografiki | 1 | *w przygotowaniu* |
 
 ### Dział IV. Grafika rastrowa

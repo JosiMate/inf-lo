@@ -13,7 +13,8 @@
     "gromadzenie-danych",
     "podstawy-grafiki-wektorowej",
     "praca-z-krzywymi",
-    "przeksztalcanie-obiektow"
+    "przeksztalcanie-obiektow",
+    "projektowanie-logo"
   ],
   "tytuly": {
     "bezpieczna-praca": "Bezpieczna praca z komputerem",
@@ -28,7 +29,8 @@
     "gromadzenie-danych": "Gromadzenie i przetwarzanie danych",
     "podstawy-grafiki-wektorowej": "Podstawy edycji grafiki wektorowej",
     "praca-z-krzywymi": "Praca z krzywymi",
-    "przeksztalcanie-obiektow": "Przekształcanie obiektów"
+    "przeksztalcanie-obiektow": "Przekształcanie obiektów",
+    "projektowanie-logo": "Projektowanie logo"
   },
   "pytania": [
     {
@@ -498,6 +500,41 @@
       "temat": "przeksztalcanie-obiektow",
       "pytanie": "Do czego służy deformacja obwiedni?",
       "odpowiedz": "Do wyginania obiektu przez przeciąganie krawędzi obwiedni, na przykład napisu na łuk. Działa jako efekt ścieżki, więc na żywo.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-logo-001",
+      "temat": "projektowanie-logo",
+      "pytanie": "Czym jest logotyp i czym różni się od znaku?",
+      "odpowiedz": "Logotyp to nazwa marki zapisana w ustalonej formie graficznej (krój pisma, kolor). Znak to rysunek bez napisu.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-logo-002",
+      "temat": "projektowanie-logo",
+      "pytanie": "Z czego składa się logo tekstowo-graficzne?",
+      "odpowiedz": "Ze znaku (rysunku) i logotypu (nazwy zapisanej graficznie), ułożonych w ustalonym układzie.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-logo-003",
+      "temat": "projektowanie-logo",
+      "pytanie": "Dlaczego logo rysuje się w grafice wektorowej?",
+      "odpowiedz": "Logo trafia na małe znaczki i wielkie plakaty. Grafika wektorowa skaluje się bez utraty ostrości.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-logo-004",
+      "temat": "projektowanie-logo",
+      "pytanie": "Po co zamienia się logotyp w ścieżkę?",
+      "odpowiedz": "Litery stają się kształtami zapisanymi w pliku, więc wyglądają tak samo na każdym komputerze, także bez tej czcionki. Można też poprawiać ich węzły.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-logo-005",
+      "temat": "projektowanie-logo",
+      "pytanie": "Jakie elementy powinna mieć wizytówka i dlaczego zostawia się marginesy?",
+      "odpowiedz": "Logo, imię i nazwisko z funkcją oraz dane kontaktowe. Marginesy chronią tekst przed obcięciem przy cięciu papieru.",
       "kod": ""
     }
   ]

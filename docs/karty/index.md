@@ -85,6 +85,11 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/przeksztalcanie-obiektow/#karta"
   },
   {
+    "plik": "projektowanie-logo",
+    "tytul": "Klasa 1 · Projektowanie logo",
+    "url": "../klasa-1/projektowanie-logo/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"

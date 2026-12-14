@@ -1,0 +1,128 @@
+{
+ "id": "inf-lo-projektowanie-logo",
+ "tytul": "Projektowanie logo",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres podstawowy · klasa 1",
+ "klasa": "1A",
+ "sufiks": "LOGO",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Z czego składa się logo",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 1, pole 1. Przeanalizuj cztery fikcyjne logo A–D.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z1_logo_a", "Logo A: znak, logotyp czy oba elementy", ""],
+      ["z1_logo_b", "Logo B: znak, logotyp czy oba elementy", ""],
+      ["z1_logo_c", "Logo C: znak, logotyp czy oba elementy", ""],
+      ["z1_logo_d", "Logo D: znak, logotyp czy oba elementy", ""],
+      ["z1_logotyp", "Czym jest logotyp (jednym zdaniem)", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_czytelne",
+     "wiersze": 3,
+     "pytanie": "Które z logo A–D najlepiej zniesie zmniejszenie do rozmiaru znaczka? Uzasadnij."
+    },
+    {
+     "typ": "wybor",
+     "id": "z1_pomoc",
+     "pytanie": "To ćwiczenie wykonałem",
+     "opcje": ["samodzielnie", "z podpowiedziami ze strony", "z pomocą nauczyciela"]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Prosty logotyp KBS",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 2, pole 2. Zamień napis w ścieżkę i popraw litery.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z2_polecenie", "Jakiego polecenia użyłeś, żeby zamienić napis w ścieżkę", ""],
+      ["z2_zmiana", "Co zmieniłeś w literach", ""],
+      ["z2_kolor", "Ile kolorów ma logotyp", ""]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z2_zrzut",
+     "opis": "logotyp KBS po zamianie w ścieżkę i poprawieniu liter"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Logo tekstowo-graficzne",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 3, pole 3. Zaprojektuj znak i połącz go z nazwą klubu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z3_znak", "Co przedstawia twój znak i dlaczego pasuje do klubu", ""],
+      ["z3_kolory", "Jakich dwóch kolorów użyłeś (nazwy lub kody)", ""],
+      ["z3_uklad", "Jak ustawiłeś znak i nazwę względem siebie", ""]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_dlaczego",
+     "wiersze": 3,
+     "pytanie": "Dlaczego wybrałeś te kolory i ten krój pisma?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "logo tekstowo-graficzne klubu: znak i nazwa w dwóch kolorach"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Wizytówka klubu",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 4, pole 4. Zbuduj wizytówkę z logo i wymyślonymi danymi.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      ["z4_rozmiar", "Jakie wymiary ma typowa wizytówka", ""],
+      ["z4_elementy", "Jakie elementy umieściłeś na wizytówce", ""],
+      ["z4_margines", "Po co zostawiłeś marginesy", ""]
+     ]
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "wizytówka klubu z logo i wymyślonymi danymi kontaktowymi"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Samoocena",
+   "poziom": "samoocena · nie oceniana",
+   "polecenie": "Na koniec: jak ci poszło.",
+   "pola": [
+    {
+     "typ": "wybor",
+     "id": "z5_poziom",
+     "pytanie": "Zaprojektować proste logo i wizytówkę potrafię teraz",
+     "opcje": ["samodzielnie, także dla innej marki", "z zaglądaniem do materiału", "z pomocą nauczyciela"]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_trudne",
+     "wiersze": 2,
+     "pytanie": "Co było najtrudniejsze na tej lekcji?"
+    }
+   ]
+  }
+ ]
+}
