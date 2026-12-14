@@ -12,7 +12,8 @@
     "tabele-przestawne",
     "gromadzenie-danych",
     "podstawy-grafiki-wektorowej",
-    "praca-z-krzywymi"
+    "praca-z-krzywymi",
+    "przeksztalcanie-obiektow"
   ],
   "tytuly": {
     "bezpieczna-praca": "Bezpieczna praca z komputerem",
@@ -26,7 +27,8 @@
     "tabele-przestawne": "Tabele przestawne",
     "gromadzenie-danych": "Gromadzenie i przetwarzanie danych",
     "podstawy-grafiki-wektorowej": "Podstawy edycji grafiki wektorowej",
-    "praca-z-krzywymi": "Praca z krzywymi"
+    "praca-z-krzywymi": "Praca z krzywymi",
+    "przeksztalcanie-obiektow": "Przekształcanie obiektów"
   },
   "pytania": [
     {
@@ -461,6 +463,41 @@
       "temat": "praca-z-krzywymi",
       "pytanie": "Na czym polega tryb Spiro narzędzia Pióro?",
       "odpowiedz": "Klikasz tylko punkty, a program sam prowadzi przez nie gładką krzywą, bez uchwytów do ręcznej korekty.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przeksztalcanie-001",
+      "temat": "przeksztalcanie-obiektow",
+      "pytanie": "Czym różni się klon od duplikatu obiektu?",
+      "odpowiedz": "Duplikat jest niezależną kopią. Klon pokazuje oryginał na bieżąco, więc zmiana oryginału (kształtu, koloru) zmienia też klon.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przeksztalcanie-002",
+      "temat": "przeksztalcanie-obiektow",
+      "pytanie": "Zmieniasz kolor oryginału. Który obiekt zmieni kolor: klon czy duplikat?",
+      "odpowiedz": "Klon. Duplikat zostaje taki, jaki był w chwili powstania.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przeksztalcanie-003",
+      "temat": "przeksztalcanie-obiektow",
+      "pytanie": "Po co robi się układ klonów, a nie ręcznie skopiowane obiekty?",
+      "odpowiedz": "Wszystkie klony wskazują jeden oryginał, więc jedna zmiana oryginału poprawia cały układ. Plik też jest mniejszy.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przeksztalcanie-004",
+      "temat": "przeksztalcanie-obiektow",
+      "pytanie": "Co robi interpolacja między dwoma kształtami?",
+      "odpowiedz": "Tworzy w zadanej liczbie kroków kształty pośrednie: od pierwszego obiektu do drugiego zmieniają się powoli kształt i kolor.",
+      "kod": ""
+    },
+    {
+      "id": "lo1-przeksztalcanie-005",
+      "temat": "przeksztalcanie-obiektow",
+      "pytanie": "Do czego służy deformacja obwiedni?",
+      "odpowiedz": "Do wyginania obiektu przez przeciąganie krawędzi obwiedni, na przykład napisu na łuk. Działa jako efekt ścieżki, więc na żywo.",
       "kod": ""
     }
   ]

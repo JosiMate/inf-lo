@@ -45,7 +45,7 @@ ciebie i nie ma nic wspólnego z ocenami.
 | --- | :---: | --- |
 | **[Podstawy edycji grafiki wektorowej](podstawy-grafiki-wektorowej.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Praca z krzywymi](praca-z-krzywymi.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Przekształcanie obiektów | 1 | *w przygotowaniu* |
+| **[Przekształcanie obiektów](przeksztalcanie-obiektow.md)** | 1 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | Projektowanie logo | 1 | *w przygotowaniu* |
 | Projektowanie infografiki | 1 | *w przygotowaniu* |
 

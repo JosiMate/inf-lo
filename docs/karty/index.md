@@ -80,6 +80,11 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/praca-z-krzywymi/#karta"
   },
   {
+    "plik": "przeksztalcanie-obiektow",
+    "tytul": "Klasa 1 · Przekształcanie obiektów",
+    "url": "../klasa-1/przeksztalcanie-obiektow/#karta"
+  },
+  {
     "plik": "prawo-w-sieci",
     "tytul": "Klasa 2 · Prawo w sieci",
     "url": "../klasa-2/prawo-w-sieci/#karta"

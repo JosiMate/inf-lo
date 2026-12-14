@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="940" viewBox="0 0 1240 940">
+  <title>Grafika wektorowa — przekształcanie obiektów (klasa 1A)</title>
+  <g id="cwiczenie-1" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 1">
+  <rect x="20" y="20" width="600" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="34" y="50" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 1. Płatek: klon i duplikat</text>
+  <text x="34" y="72" font-family="sans-serif" font-size="13" fill="#5d6d7e">Zrób klon i duplikat płatka, potem zmień wypełnienie oryginału.</text>
+    <path id="platek" d="M 0,0 C 10,-40 55,-48 85,0 C 55,48 10,40 0,0 Z" transform="translate(70 250) scale(1.5)" fill="#f5b041" stroke="#a04000" stroke-width="2"/>
+    <text x="70" y="330" font-family="sans-serif" font-size="13" fill="#5d6d7e">oryginał</text>
+    <text x="40" y="445" font-family="sans-serif" font-size="13" fill="#5d6d7e">Najpierw zrób klon i duplikat, dopiero potem zmień kolor oryginału.</text>
+  </g>
+  <g id="cwiczenie-2" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 2">
+  <rect x="640" y="20" width="580" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="654" y="50" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 2. Układ klonów</text>
+  <text x="654" y="72" font-family="sans-serif" font-size="13" fill="#5d6d7e">Z jednego płatka zrób układ 6 × 6; każda kolumna obrócona o 15° bardziej.</text>
+    <path id="platek-siatka" d="M 0,0 C 10,-40 55,-48 85,0 C 55,48 10,40 0,0 Z" transform="translate(670 125) scale(0.5)" fill="#58a050" stroke="#2e6b27" stroke-width="2"/>
+    <text x="660" y="445" font-family="sans-serif" font-size="13" fill="#5d6d7e">Ten płatek to oryginał w lewym górnym rogu układu — reszta ma być jego klonami.</text>
+  </g>
+  <g id="cwiczenie-3" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 3">
+  <rect x="20" y="480" width="600" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="34" y="510" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 3. Interpolacja</text>
+  <text x="34" y="532" font-family="sans-serif" font-size="13" fill="#5d6d7e">Wygeneruj kształty pośrednie między okręgiem a gwiazdą.</text>
+    <path id="okrag-start" d="M 120,645 C 150.4,645 175,669.6 175,700 C 175,730.4 150.4,755 120,755 C 89.6,755 65,730.4 65,700 C 65,669.6 89.6,645 120,645 Z" fill="#f5b041" stroke="#a04000" stroke-width="2"/>
+    <path id="gwiazda-koniec" d="M 520,630 L 537.6,675.7 L 586.6,678.4 L 548.5,709.3 L 561.1,756.6 L 520,730 L 478.9,756.6 L 491.5,709.3 L 453.4,678.4 L 502.4,675.7 Z" fill="#2e86c1" stroke="#1b4f72" stroke-width="2"/>
+    <text x="70" y="790" font-family="sans-serif" font-size="13" fill="#5d6d7e">okrąg (początek)</text>
+    <text x="460" y="790" font-family="sans-serif" font-size="13" fill="#5d6d7e">gwiazda (koniec)</text>
+    <text x="40" y="905" font-family="sans-serif" font-size="13" fill="#5d6d7e">Oba kształty są już ścieżkami. Przejście ma mieć 5 kroków, potem 10.</text>
+  </g>
+  <g id="cwiczenie-4" inkscape:groupmode="layer" inkscape:label="Ćwiczenie 4">
+  <rect x="640" y="480" width="580" height="440" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+  <text x="654" y="510" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Ćwiczenie 4. Deformacja obwiedni</text>
+  <text x="654" y="532" font-family="sans-serif" font-size="13" fill="#5d6d7e">Wygnij napis tak, żeby wypełnił szary łuk.</text>
+    <path id="luk-wzor" d="M 690,745 Q 930,585 1170,745 L 1170,805 Q 930,645 690,805 Z" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="6 5"/>
+    <text id="napis" x="930" y="800" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="bold" fill="#1b4f72">NAPIS NA ŁUKU</text>
+    <text x="660" y="905" font-family="sans-serif" font-size="13" fill="#5d6d7e">Napis to tekst — zamień go w ścieżkę, zanim nałożysz efekt.</text>
+  </g>
+</svg>
